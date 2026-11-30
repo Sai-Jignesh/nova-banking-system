@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <defs>
+        <linearGradient id="novaGradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#2563eb"/>
+            <stop offset="100%" stop-color="#0f172a"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="200" height="200" rx="42" fill="url(#novaGradient)"/>
+
+    <path
+        d="M48 145V55h22l60 58V55h22v90h-21L70 86v59H48Z"
+        fill="#ffffff"
+    />
+
+    <circle cx="151" cy="145" r="7" fill="#60a5fa"/>
+</svg>

@@ -4,265 +4,259 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="NOVA Bank digital banking dashboard">
-    <title>NOVA Bank | Digital Banking</title>
+    <title>NOVA Bank | Dashboard</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
 
     <header class="topbar">
-        <a href="index.html" class="brand">
-            <span class="brand-icon">N</span>
-            <span>NOVA<span class="brand-light">BANK</span></span>
-        </a>
+        <div class="brand">
+            <i data-lucide="landmark"></i>
+            <span>NOVA Bank</span>
+        </div>
 
-        <div class="topbar-right">
-            <span class="welcome">Welcome back, Jignesh</span>
-            <button class="profile-button" aria-label="User profile">SJ</button>
+        <div class="topbar-actions">
+            <button class="icon-button" aria-label="Notifications">
+                <i data-lucide="bell"></i>
+            </button>
+            <div class="user-profile">
+                <span class="user-avatar">J</span>
+                <span>Jignesh</span>
+            </div>
         </div>
     </header>
 
     <div class="dashboard-layout">
 
         <aside class="sidebar">
-            <nav>
-                <p class="nav-heading">MAIN MENU</p>
-
-                <a href="index.html" class="nav-link active">
-                    <span>▦</span> Dashboard
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
                 </a>
 
                 <a href="#" class="nav-link">
-                    <span>▤</span> My Accounts
+                    <i data-lucide="wallet"></i>
+                    <span>My Accounts</span>
                 </a>
 
                 <a href="#" class="nav-link">
-                    <span>⇄</span> Transfers
+                    <i data-lucide="arrow-left-right"></i>
+                    <span>Transfers</span>
                 </a>
 
                 <a href="#" class="nav-link">
-                    <span>↗</span> Transactions
+                    <i data-lucide="receipt"></i>
+                    <span>Transactions</span>
                 </a>
 
                 <a href="#" class="nav-link">
-                    <span>▣</span> Cards
+                    <i data-lucide="credit-card"></i>
+                    <span>Cards</span>
                 </a>
 
                 <a href="#" class="nav-link">
-                    <span>▧</span> Payments
-                </a>
-
-                <p class="nav-heading secondary-heading">PREFERENCES</p>
-
-                <a href="#" class="nav-link">
-                    <span>⚙</span> Settings
+                    <i data-lucide="chart-no-axes-combined"></i>
+                    <span>Analytics</span>
                 </a>
 
                 <a href="#" class="nav-link">
-                    <span>?</span> Help & Support
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
                 </a>
             </nav>
-
-            <div class="sidebar-footer">
-                <div class="security-indicator">
-                    <span class="security-dot"></span>
-                    Secure Banking
-                </div>
-                <p>NOVA Bank © 2026</p>
-            </div>
         </aside>
 
         <main class="main-content">
 
-            <section class="page-heading">
+            <section class="welcome-section">
                 <div>
-                    <p class="breadcrumb">Pages / Dashboard</p>
-                    <h1>Dashboard</h1>
-                    <p class="page-subtitle">
-                        Here's an overview of your financial activity.
-                    </p>
+                    <h1>Good afternoon, Jignesh</h1>
+                    <p>Here's an overview of your finances.</p>
                 </div>
+            </section>
 
-                <button class="btn btn-primary">+ New Transfer</button>
+            <section class="balance-card">
+                <div class="balance-heading">
+                    <span>Total Balance</span>
+                    <i data-lucide="eye"></i>
+                </div>
+                <h2>₹8,45,250.00</h2>
+                <p>Across all your accounts</p>
             </section>
 
             <section class="overview-grid">
 
-                <article class="balance-card">
-                    <div class="balance-top">
-                        <span>Total Account Balance</span>
-                        <span class="balance-icon">₹</span>
+                <div class="overview-card">
+                    <div class="overview-icon income-icon">
+                        <i data-lucide="trending-up"></i>
                     </div>
-
-                    <h2>₹8,45,250.00</h2>
-                    <p>Across all your accounts</p>
-
-                    <div class="balance-footer">
-                        <span>•••• •••• •••• 7190</span>
-                        <span>Primary Account</span>
+                    <div>
+                        <p>Total Income</p>
+                        <h3>₹1,25,000</h3>
                     </div>
-                </article>
+                </div>
 
-                <article class="card overview-card">
-                    <div class="overview-icon income-icon">↙</div>
-                    <p>Total Income</p>
-                    <h2>₹1,25,000</h2>
-                    <span class="positive">+8.5% this month</span>
-                </article>
+                <div class="overview-card">
+                    <div class="overview-icon expense-icon">
+                        <i data-lucide="trending-down"></i>
+                    </div>
+                    <div>
+                        <p>Total Expenses</p>
+                        <h3>₹42,850</h3>
+                    </div>
+                </div>
 
-                <article class="card overview-card">
-                    <div class="overview-icon expense-icon">↗</div>
-                    <p>Total Expenses</p>
-                    <h2>₹42,850</h2>
-                    <span class="negative">+3.2% this month</span>
-                </article>
-
-                <article class="card overview-card">
-                    <div class="overview-icon savings-icon">◈</div>
-                    <p>Total Savings</p>
-                    <h2>₹82,150</h2>
-                    <span class="positive">+12.4% this month</span>
-                </article>
+                <div class="overview-card">
+                    <div class="overview-icon savings-icon">
+                        <i data-lucide="piggy-bank"></i>
+                    </div>
+                    <div>
+                        <p>Total Savings</p>
+                        <h3>₹82,150</h3>
+                    </div>
+                </div>
 
             </section>
 
             <section class="dashboard-columns">
 
-                <article class="card accounts-section">
-                    <div class="section-header">
-                        <div>
-                            <h2>My Accounts</h2>
-                            <p>Overview of your bank accounts</p>
-                        </div>
+                <div class="dashboard-panel">
+                    <div class="section-heading">
+                        <h2>My Accounts</h2>
                         <a href="#">View all</a>
                     </div>
 
                     <div class="account-item">
-                        <div class="account-symbol savings-symbol">S</div>
+                        <div class="account-icon">
+                            <i data-lucide="wallet"></i>
+                        </div>
                         <div class="account-details">
                             <h3>Savings Account</h3>
                             <p>•••• 7190</p>
                         </div>
-                        <strong>₹5,45,250</strong>
+                        <strong>₹5,25,000</strong>
                     </div>
 
                     <div class="account-item">
-                        <div class="account-symbol current-symbol">C</div>
+                        <div class="account-icon">
+                            <i data-lucide="landmark"></i>
+                        </div>
                         <div class="account-details">
                             <h3>Current Account</h3>
                             <p>•••• 8241</p>
                         </div>
-                        <strong>₹2,00,000</strong>
+                        <strong>₹2,20,250</strong>
                     </div>
 
                     <div class="account-item">
-                        <div class="account-symbol deposit-symbol">F</div>
+                        <div class="account-icon">
+                            <i data-lucide="piggy-bank"></i>
+                        </div>
                         <div class="account-details">
                             <h3>Fixed Deposit</h3>
                             <p>•••• 5623</p>
                         </div>
                         <strong>₹1,00,000</strong>
                     </div>
-                </article>
+                </div>
 
-                <article class="card quick-actions">
-                    <div class="section-header">
-                        <div>
-                            <h2>Quick Actions</h2>
-                            <p>Manage your money easily</p>
-                        </div>
+                <div class="dashboard-panel">
+                    <div class="section-heading">
+                        <h2>Quick Actions</h2>
                     </div>
 
-                    <div class="actions-grid">
-                        <button class="action-button">
-                            <span>⇄</span>
-                            Transfer
+                    <div class="quick-actions">
+                        <button class="quick-action">
+                            <i data-lucide="send"></i>
+                            <span>Send Money</span>
                         </button>
 
-                        <button class="action-button">
-                            <span>▧</span>
-                            Pay Bills
+                        <button class="quick-action">
+                            <i data-lucide="download"></i>
+                            <span>Request Money</span>
                         </button>
 
-                        <button class="action-button">
-                            <span>＋</span>
-                            Add Money
+                        <button class="quick-action">
+                            <i data-lucide="receipt-text"></i>
+                            <span>Pay Bills</span>
                         </button>
 
-                        <button class="action-button">
-                            <span>▣</span>
-                            Manage Cards
+                        <button class="quick-action">
+                            <i data-lucide="credit-card"></i>
+                            <span>Manage Cards</span>
                         </button>
                     </div>
-                </article>
+                </div>
 
             </section>
 
-            <section class="card transactions-section">
-                <div class="section-header">
-                    <div>
-                        <h2>Recent Transactions</h2>
-                        <p>Your latest financial activity</p>
-                    </div>
-                    <a href="#">View all transactions</a>
+            <section class="dashboard-panel transactions-panel">
+                <div class="section-heading">
+                    <h2>Recent Transactions</h2>
+                    <a href="#">View all</a>
                 </div>
 
                 <div class="table-wrapper">
-                    <table>
+                    <table class="transactions-table">
                         <thead>
                             <tr>
-                                <th>Transaction</th>
+                                <th>Description</th>
                                 <th>Date</th>
                                 <th>Category</th>
-                                <th>Status</th>
                                 <th>Amount</th>
+                                <th>Status</th>
                             </tr>
                         </thead>
 
                         <tbody>
                             <tr>
-                                <td>Amazon India</td>
+                                <td>Amazon Shopping</td>
                                 <td>30 Nov 2026</td>
                                 <td>Shopping</td>
-                                <td><span class="status status-success">Completed</span></td>
-                                <td class="amount-negative">- ₹2,450</td>
+                                <td class="expense-amount">- ₹2,499</td>
+                                <td><span class="status-success">Completed</span></td>
                             </tr>
 
                             <tr>
                                 <td>Monthly Salary</td>
-                                <td>29 Nov 2026</td>
+                                <td>28 Nov 2026</td>
                                 <td>Income</td>
-                                <td><span class="status status-success">Completed</span></td>
-                                <td class="amount-positive">+ ₹75,000</td>
+                                <td class="income-amount">+ ₹75,000</td>
+                                <td><span class="status-success">Completed</span></td>
                             </tr>
 
                             <tr>
                                 <td>Electricity Bill</td>
-                                <td>27 Nov 2026</td>
+                                <td>26 Nov 2026</td>
                                 <td>Utilities</td>
-                                <td><span class="status status-pending">Pending</span></td>
-                                <td class="amount-negative">- ₹1,850</td>
+                                <td class="expense-amount">- ₹1,850</td>
+                                <td><span class="status-success">Completed</span></td>
                             </tr>
 
                             <tr>
-                                <td>Food & Dining</td>
-                                <td>25 Nov 2026</td>
+                                <td>Restaurant Payment</td>
+                                <td>24 Nov 2026</td>
                                 <td>Food</td>
-                                <td><span class="status status-success">Completed</span></td>
-                                <td class="amount-negative">- ₹1,200</td>
+                                <td class="expense-amount">- ₹1,200</td>
+                                <td><span class="status-success">Completed</span></td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
 
-            <footer class="main-footer">
-                <p>© 2026 NOVA Bank. All rights reserved.</p>
-                <p>Secure. Simple. Smart Banking.</p>
-            </footer>
-
         </main>
     </div>
+
+    <footer class="footer">
+        <p>© 2026 NOVA Bank. All rights reserved.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
 
 </body>
 </html>

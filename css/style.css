@@ -239,3 +239,522 @@ th {
         padding: 10px 15px;
     }
 }
+
+/* =========================================
+   NOVA BANK - DASHBOARD LAYOUT
+========================================= */
+
+/* Top Navigation */
+.topbar {
+    height: 76px;
+    padding: 0 32px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: 1px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 10px;
+    font-size: 22px;
+}
+
+.brand-light {
+    font-weight: 400;
+    color: var(--accent);
+    margin-left: 3px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.welcome {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.profile-button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Main Layout */
+.dashboard-layout {
+    display: flex;
+    min-height: calc(100vh - 76px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 245px;
+    flex-shrink: 0;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 28px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nav-heading {
+    padding: 0 12px;
+    margin-bottom: 13px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #94a3b8;
+}
+
+.secondary-heading {
+    margin-top: 32px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.nav-link span {
+    width: 22px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.nav-link.active {
+    font-weight: 700;
+}
+
+.sidebar-footer {
+    padding: 15px 12px 0;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.security-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    color: var(--success);
+    font-weight: 600;
+}
+
+.security-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--success);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 32px;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.breadcrumb {
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.page-heading h1 {
+    font-size: 28px;
+}
+
+.page-subtitle {
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* Overview Cards */
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.balance-card {
+    padding: 23px;
+    color: white;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, #173b70, #24558e);
+    box-shadow: var(--shadow-md);
+}
+
+.balance-top,
+.balance-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.balance-top span:first-child {
+    font-size: 13px;
+    color: #d8e5f6;
+}
+
+.balance-icon {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: rgba(255,255,255,0.15);
+}
+
+.balance-card h2 {
+    color: white;
+    font-size: 28px;
+    margin: 18px 0 5px;
+}
+
+.balance-card p {
+    color: #d8e5f6;
+    font-size: 12px;
+}
+
+.balance-footer {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    color: #e0eafa;
+    font-size: 11px;
+}
+
+.overview-card {
+    min-width: 0;
+}
+
+.overview-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 17px;
+}
+
+.income-icon {
+    background: #e5f6ed;
+    color: #16834a;
+}
+
+.expense-icon {
+    background: #fdebed;
+    color: #dc3545;
+}
+
+.savings-icon {
+    background: #eaf1fb;
+    color: #173b70;
+}
+
+.overview-card p {
+    font-size: 13px;
+}
+
+.overview-card h2 {
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+.positive,
+.negative {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.positive {
+    color: var(--success);
+}
+
+.negative {
+    color: var(--danger);
+}
+
+/* Dashboard Sections */
+.dashboard-columns {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 17px;
+}
+
+.section-header p {
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.section-header a {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Account List */
+.account-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.account-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.account-symbol {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.savings-symbol {
+    background: #eaf1fb;
+    color: #173b70;
+}
+
+.current-symbol {
+    background: #e5f6ed;
+    color: #16834a;
+}
+
+.deposit-symbol {
+    background: #fff4df;
+    color: #b7791f;
+}
+
+.account-details {
+    flex: 1;
+}
+
+.account-details h3 {
+    font-size: 13px;
+}
+
+.account-details p {
+    font-size: 11px;
+}
+
+.account-item strong {
+    font-size: 13px;
+}
+
+/* Quick Actions */
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.action-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 19px 10px;
+    background: #f7f9fc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.action-button span {
+    color: var(--primary);
+    font-size: 23px;
+}
+
+.action-button:hover {
+    background: var(--primary-light);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* Transactions */
+.transactions-section {
+    margin-bottom: 24px;
+}
+
+.amount-negative {
+    color: var(--danger);
+    font-weight: 600;
+}
+
+.amount-positive {
+    color: var(--success);
+    font-weight: 600;
+}
+
+/* Footer */
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 18px 0 5px;
+    font-size: 11px;
+}
+
+/* Responsive Dashboard */
+@media (max-width: 1100px) {
+    .overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        padding: 0 18px;
+    }
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        padding: 22px 18px;
+    }
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 12px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .sidebar nav {
+        display: flex;
+        gap: 7px;
+        overflow-x: auto;
+    }
+
+    .nav-heading,
+    .secondary-heading,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .nav-link {
+        flex-shrink: 0;
+        margin: 0;
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .nav-link span {
+        display: none;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 20px 14px;
+    }
+
+    .welcome {
+        display: none;
+    }
+
+    .main-footer {
+        flex-direction: column;
+    }
+
+    .account-item strong {
+        font-size: 12px;
+    }
+}

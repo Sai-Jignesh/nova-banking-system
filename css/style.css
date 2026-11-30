@@ -913,3 +913,61 @@ button {
         overflow: hidden;
     }
 }
+
+/* NOVA Bank - Print Friendly Dashboard */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        font-size: 12px;
+    }
+
+    .topbar,
+    .sidebar,
+    .footer,
+    .quick-actions,
+    .icon-button,
+    button,
+    a {
+        display: none !important;
+    }
+
+    .dashboard-layout {
+        display: block !important;
+    }
+
+    .main-content {
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .balance-card,
+    .overview-card,
+    .dashboard-panel {
+        box-shadow: none !important;
+        border: 1px solid #d1d5db !important;
+        break-inside: avoid;
+    }
+
+    .dashboard-columns {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .transactions-table {
+        width: 100%;
+        font-size: 10px;
+    }
+
+    .transactions-table th,
+    .transactions-table td {
+        padding: 8px;
+    }
+}
+

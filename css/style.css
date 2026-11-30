@@ -787,3 +787,48 @@ button {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* NOVA Bank - Transaction Table Improvements */
+
+.transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.transactions-table th,
+.transactions-table td {
+    padding: 15px 18px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.transactions-table thead th {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.transactions-table tbody tr {
+    border-bottom: 1px solid #e2e8f0;
+    transition: background-color 0.2s ease;
+}
+
+.transactions-table tbody tr:nth-child(even) {
+    background-color: #fafbfc;
+}
+
+.transactions-table tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+.transactions-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}

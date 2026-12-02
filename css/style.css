@@ -1001,3 +1001,14 @@ html {
 ::-webkit-scrollbar-thumb:hover {
     background: #64748b;
 }
+
+/* NOVA Bank - Card Hover Effect */
+.overview-card,
+.dashboard-panel {
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.overview-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}

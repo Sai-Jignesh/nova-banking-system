@@ -1085,3 +1085,21 @@ button:active {
     cursor: not-allowed;
 }
 
+/* NOVA Bank - Border Utilities */
+.border-light {
+    border: 1px solid #e2e8f0;
+}
+
+.border-radius-sm {
+    border-radius: 6px;
+}
+
+.border-radius-md {
+    border-radius: 12px;
+}
+
+.border-radius-lg {
+    border-radius: 18px;
+}
+
+

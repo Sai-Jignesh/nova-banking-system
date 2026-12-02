@@ -1180,4 +1180,14 @@ button:active {
     z-index: 100;
 }
 
+/* NOVA Bank - Link Hover Effect */
+a {
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #2563eb;
+}
+
+
 

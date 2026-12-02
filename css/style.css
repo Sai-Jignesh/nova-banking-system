@@ -1067,3 +1067,12 @@ button:active {
     color: #991b1b;
 }
 
+/* NOVA Bank - Shadow Utility */
+.shadow-sm {
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.shadow-md {
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.10);
+}
+

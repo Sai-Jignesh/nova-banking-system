@@ -1208,5 +1208,15 @@ a:hover {
     border-radius: 12px;
 }
 
+/* NOVA Bank - Account Item Hover */
+.account-item {
+    transition: background-color 0.2s ease;
+    border-radius: 10px;
+}
+
+.account-item:hover {
+    background-color: #f8fafc;
+}
+
 
 

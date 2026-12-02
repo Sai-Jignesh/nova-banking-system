@@ -1159,4 +1159,25 @@ button:active {
     font-weight: 700;
 }
 
+/* NOVA Bank - Tooltip */
+.nova-tooltip {
+    position: relative;
+    cursor: help;
+}
+
+.nova-tooltip:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 7px 11px;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+    z-index: 100;
+}
+
 

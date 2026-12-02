@@ -976,3 +976,9 @@ html {
     scroll-behavior: smooth;
 }
 
+
+/* NOVA Bank - Text Selection */
+::selection {
+    background-color: #2563eb;
+    color: #ffffff;
+}

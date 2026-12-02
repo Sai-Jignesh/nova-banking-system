@@ -1135,4 +1135,14 @@ button:active {
     }
 }
 
+/* NOVA Bank - Notification Indicator */
+.notification-dot {
+    width: 9px;
+    height: 9px;
+    display: inline-block;
+    background-color: #ef4444;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+}
+
 

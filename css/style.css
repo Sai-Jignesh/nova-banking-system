@@ -1036,3 +1036,10 @@ button:active {
     border: none;
     margin: 16px 0;
 }
+
+/* NOVA Bank - Muted Text Utility */
+.text-muted {
+    color: #64748b;
+    font-size: 13px;
+}
+

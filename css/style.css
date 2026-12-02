@@ -1102,4 +1102,20 @@ button:active {
     border-radius: 18px;
 }
 
+/* NOVA Bank - Loading Spinner */
+.nova-spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid #dbeafe;
+    border-top-color: #2563eb;
+    border-radius: 50%;
+    animation: nova-spin 0.8s linear infinite;
+}
+
+@keyframes nova-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
 

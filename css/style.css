@@ -1198,5 +1198,15 @@ a:hover {
     border-color: #cbd5e1;
 }
 
+/* NOVA Bank - Quick Action Spacing */
+.quick-actions {
+    gap: 14px;
+}
+
+.quick-action {
+    padding: 18px 12px;
+    border-radius: 12px;
+}
+
 
 

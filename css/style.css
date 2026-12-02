@@ -1189,5 +1189,14 @@ a:hover {
     color: #2563eb;
 }
 
+/* NOVA Bank - Panel Border Effect */
+.dashboard-panel {
+    border: 1px solid #e8edf4;
+}
+
+.dashboard-panel:hover {
+    border-color: #cbd5e1;
+}
+
 
 

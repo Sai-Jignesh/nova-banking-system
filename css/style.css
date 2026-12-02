@@ -1076,3 +1076,12 @@ button:active {
     box-shadow: 0 4px 14px rgba(15, 23, 42, 0.10);
 }
 
+/* NOVA Bank - Pointer Utility */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.cursor-not-allowed {
+    cursor: not-allowed;
+}
+

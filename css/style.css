@@ -1118,4 +1118,21 @@ button:active {
     }
 }
 
+/* NOVA Bank - Fade In Animation */
+.fade-in {
+    animation: nova-fade-in 0.5s ease-in-out;
+}
+
+@keyframes nova-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 

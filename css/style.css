@@ -1363,6 +1363,24 @@ a:hover {
     margin-top: 30px;
 }
 
+/* NOVA Bank - Mobile Typography */
+@media (max-width: 480px) {
+    .balance-card h2 {
+        font-size: 27px;
+    }
+
+    .section-heading h2 {
+        font-size: 16px;
+    }
+
+    .account-details h3 {
+        font-size: 14px;
+    }
+
+    .account-item strong {
+        font-size: 13px;
+    }
+}
 
 
 

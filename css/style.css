@@ -1301,5 +1301,14 @@ a:hover {
     margin-bottom: 8px;
 }
 
+/* NOVA Bank - Account Balance Alignment */
+.account-item strong {
+    margin-left: auto;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    white-space: nowrap;
+}
+
 
 

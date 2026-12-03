@@ -1284,5 +1284,13 @@ a:hover {
     line-height: 1.5;
 }
 
+/* NOVA Bank - Sidebar Icon Alignment */
+.nav-link i {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    stroke-width: 1.8;
+}
+
 
 

@@ -1259,5 +1259,15 @@ a:hover {
     font-size: 13px;
 }
 
+/* NOVA Bank - Sidebar Navigation Hover */
+.nav-link {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+
 
 

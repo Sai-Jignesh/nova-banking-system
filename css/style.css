@@ -1292,5 +1292,14 @@ a:hover {
     stroke-width: 1.8;
 }
 
+/* NOVA Bank - Quick Action Icons */
+.quick-action i {
+    width: 22px;
+    height: 22px;
+    stroke-width: 1.8;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
 
 

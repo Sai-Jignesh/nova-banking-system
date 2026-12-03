@@ -1310,5 +1310,18 @@ a:hover {
     white-space: nowrap;
 }
 
+/* NOVA Bank - Balance Card Icon */
+.balance-heading i {
+    width: 20px;
+    height: 20px;
+    opacity: 0.85;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.balance-heading i:hover {
+    opacity: 1;
+}
+
 
 

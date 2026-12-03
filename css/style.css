@@ -1334,5 +1334,25 @@ a:hover {
     font-weight: 600;
 }
 
+/* NOVA Bank - Financial Amount Colours */
+.income-amount {
+    color: #16a34a;
+    font-weight: 700;
+}
+
+.expense-amount {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+/* NOVA Bank - Panel Heading Styling */
+.section-heading h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -0.3px;
+}
+
+
 
 

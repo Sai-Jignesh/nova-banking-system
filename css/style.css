@@ -1577,6 +1577,14 @@ body {
     margin-bottom: 10px;
 }
 
+/* NOVA Bank - Transaction Row Spacing */
+.transactions-table tbody td {
+    padding-top: 17px;
+    padding-bottom: 17px;
+    line-height: 1.5;
+}
+
+
 
 
 

@@ -1382,5 +1382,13 @@ a:hover {
     }
 }
 
+/* NOVA Bank - Welcome Heading Enhancement */
+.welcome-section h1 {
+    color: #0f172a;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+    line-height: 1.3;
+}
+
 
 

@@ -1655,6 +1655,17 @@ body {
     padding: 12px;
 }
 
+/* NOVA Bank - Footer Border Enhancement */
+.footer {
+    border-top: 1px solid #e2e8f0;
+    background-color: #ffffff;
+}
+
+.footer p {
+    line-height: 1.6;
+    letter-spacing: 0.2px;
+}
+
 
 
 

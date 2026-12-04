@@ -1704,7 +1704,15 @@ textarea:focus-visible {
     outline: 3px solid rgba(59, 130, 246, 0.75);
     outline-offset: 3px;
 }
+/* NOVA Bank - Overview Card Hover */
+.overview-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
 
+.overview-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
 
 
 

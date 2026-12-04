@@ -1530,6 +1530,15 @@ textarea:focus {
     margin-bottom: 0;
 }
 
+/* NOVA Bank - Dashboard Background */
+body {
+    background-color: #f8fafc;
+}
+
+.dashboard-layout {
+    background-color: #f8fafc;
+}
+
 
 
 

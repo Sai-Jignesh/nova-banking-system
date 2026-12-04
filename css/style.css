@@ -1478,5 +1478,14 @@ textarea:focus {
     font-variant-numeric: tabular-nums;
 }
 
+/* NOVA Bank - Overview Card Spacing */
+.overview-grid {
+    gap: 20px;
+}
+
+.overview-card {
+    padding: 20px;
+}
+
 
 

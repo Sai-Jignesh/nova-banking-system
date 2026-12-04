@@ -1666,6 +1666,20 @@ body {
     letter-spacing: 0.2px;
 }
 
+/* NOVA Bank - Welcome Description */
+.welcome-section p {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.1px;
+}
+
+/* NOVA Bank - Account Balance Typography */
+.account-item strong {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.3px;
+}
+
 
 
 

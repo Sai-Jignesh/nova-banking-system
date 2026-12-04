@@ -1559,6 +1559,24 @@ body {
     font-variant-numeric: tabular-nums;
 }
 
+/* NOVA Bank - Empty Transaction State */
+.empty-state {
+    padding: 32px 20px;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.empty-state i {
+    width: 28px;
+    height: 28px;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
 
 
 

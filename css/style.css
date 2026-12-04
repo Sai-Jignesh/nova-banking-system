@@ -1625,6 +1625,15 @@ body {
     box-shadow: 0 5px 16px rgba(15, 23, 42, 0.07);
 }
 
+/* NOVA Bank - Active Sidebar Indicator */
+.nav-link.active {
+    background-color: #eff6ff;
+    color: #2563eb;
+    font-weight: 700;
+    border-left: 3px solid #2563eb;
+    border-radius: 0 8px 8px 0;
+}
+
 
 
 

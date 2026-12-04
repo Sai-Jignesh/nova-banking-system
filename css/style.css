@@ -1634,6 +1634,17 @@ body {
     border-radius: 0 8px 8px 0;
 }
 
+/* NOVA Bank - Sidebar Navigation Spacing */
+.sidebar-nav {
+    gap: 8px;
+}
+
+.nav-link {
+    padding: 12px 14px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
 
 
 

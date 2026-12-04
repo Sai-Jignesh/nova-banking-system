@@ -1713,6 +1713,13 @@ textarea:focus-visible {
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
 }
+/* NOVA Bank - Sidebar Navigation Hover */
+.sidebar nav a {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
 
+.sidebar nav a:hover {
+    background-color: rgba(59, 130, 246, 0.08);
+}
 
 

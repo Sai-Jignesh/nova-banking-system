@@ -1521,6 +1521,15 @@ textarea:focus {
     line-height: 1.4;
 }
 
+/* NOVA Bank - Dashboard Section Spacing */
+.main-content > section {
+    margin-bottom: 24px;
+}
+
+.main-content > section:last-child {
+    margin-bottom: 0;
+}
+
 
 
 

@@ -1513,5 +1513,14 @@ textarea:focus {
     color: #2563eb;
 }
 
+/* NOVA Bank - Quick Action Typography */
+.quick-action span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    line-height: 1.4;
+}
+
+
 
 

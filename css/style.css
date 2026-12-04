@@ -1419,5 +1419,19 @@ a:hover {
     height: 20px;
 }
 
+/* NOVA Bank - Account Details Typography */
+.account-details h3 {
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 4px;
+}
+
+.account-details p {
+    color: #94a3b8;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
 
 

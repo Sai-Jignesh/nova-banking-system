@@ -1549,6 +1549,16 @@ body {
     border-color: #bfdbfe;
 }
 
+/* NOVA Bank - Balance Card Enhancement */
+.balance-card {
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.balance-card h2 {
+    font-variant-numeric: tabular-nums;
+}
+
 
 
 

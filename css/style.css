@@ -1608,6 +1608,13 @@ body {
     background-color: #eff6ff;
 }
 
+/* NOVA Bank - Dashboard Content Width */
+.main-content {
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 
 
 

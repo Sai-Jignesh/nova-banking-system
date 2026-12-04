@@ -1401,5 +1401,23 @@ a:hover {
     background-color: #eff6ff;
 }
 
+/* NOVA Bank - Account Icon Styling */
+.account-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.account-icon i {
+    width: 20px;
+    height: 20px;
+}
+
 
 

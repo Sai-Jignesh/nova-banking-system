@@ -1453,5 +1453,13 @@ textarea:focus {
     outline: none;
 }
 
+/* NOVA Bank - Welcome Section Enhancement */
+.welcome-section {
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #f1f5f9;
+}
+
 
 

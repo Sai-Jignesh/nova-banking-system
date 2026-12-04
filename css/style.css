@@ -1487,5 +1487,15 @@ textarea:focus {
     padding: 20px;
 }
 
+/* NOVA Bank - Recent Transactions Panel */
+.transactions-panel {
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.transactions-panel .section-heading {
+    margin-bottom: 16px;
+}
+
 
 

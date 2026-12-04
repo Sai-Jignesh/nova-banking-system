@@ -1497,5 +1497,21 @@ textarea:focus {
     margin-bottom: 16px;
 }
 
+/* NOVA Bank - Financial Overview Icons */
+.income-icon {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.expense-icon {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.savings-icon {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
 
 

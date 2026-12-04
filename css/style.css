@@ -1539,6 +1539,16 @@ body {
     background-color: #f8fafc;
 }
 
+/* NOVA Bank - Overview Card Borders */
+.overview-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.overview-card:hover {
+    border-color: #bfdbfe;
+}
+
 
 
 

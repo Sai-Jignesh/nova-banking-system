@@ -1471,5 +1471,12 @@ textarea:focus {
     border-bottom: none;
 }
 
+/* NOVA Bank - Transaction Amount Alignment */
+.transactions-table th:nth-child(4),
+.transactions-table td:nth-child(4) {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
 
 

@@ -1461,5 +1461,15 @@ textarea:focus {
     border: 1px solid #f1f5f9;
 }
 
+/* NOVA Bank - Account Section Separators */
+.account-item {
+    border-bottom: 1px solid #f1f5f9;
+    padding: 14px 10px;
+}
+
+.account-item:last-child {
+    border-bottom: none;
+}
+
 
 

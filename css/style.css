@@ -1599,6 +1599,15 @@ body {
 }
 
 
+/* NOVA Bank - Transaction Row Hover */
+.transactions-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.transactions-table tbody tr:hover {
+    background-color: #eff6ff;
+}
+
 
 
 

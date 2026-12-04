@@ -1615,6 +1615,17 @@ body {
     margin-right: auto;
 }
 
+/* NOVA Bank - Dashboard Panel Shadows */
+.dashboard-panel {
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: box-shadow 0.2s ease;
+}
+
+.dashboard-panel:hover {
+    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.07);
+}
+
+
 
 
 

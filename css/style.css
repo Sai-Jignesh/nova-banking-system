@@ -1824,5 +1824,10 @@ textarea:focus {
     flex-direction: column;
     justify-content: space-between;
 }
+/* NOVA Bank - Dashboard Card Icon Alignment */
+.dashboard-cards .overview-icon {
+    align-self: flex-start;
+    margin-bottom: 16px;
+}
 
 

@@ -1834,5 +1834,15 @@ textarea:focus {
     line-height: 1.6;
     overflow-wrap: break-word;
 }
+/* NOVA Bank - Transaction Table Readability */
+.transaction-table th,
+.transaction-table td {
+    padding: 14px 16px;
+    vertical-align: middle;
+}
+
+.transaction-table th {
+    white-space: nowrap;
+}
 
 

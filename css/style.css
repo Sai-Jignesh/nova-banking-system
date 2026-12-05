@@ -1776,5 +1776,10 @@ textarea:focus {
     border-color: #3b82f6;
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
 }
+/* NOVA Bank - Custom Text Selection */
+::selection {
+    background-color: rgba(59, 130, 246, 0.2);
+    color: #1e40af;
+}
 
 

@@ -1742,5 +1742,13 @@ textarea:focus-visible {
 .sidebar nav a.active i {
     color: #2563eb;
 }
+/* NOVA Bank - Transaction Row Hover */
+.transaction-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.transaction-table tbody tr:hover {
+    background-color: rgba(59, 130, 246, 0.04);
+}
 
 

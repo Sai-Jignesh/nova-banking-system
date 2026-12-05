@@ -1797,5 +1797,16 @@ textarea:focus {
 .dashboard-cards > * {
     min-width: 0;
 }
+/* NOVA Bank - Mobile Dashboard Spacing */
+@media (max-width: 768px) {
+    .dashboard-cards {
+        gap: 14px;
+    }
+
+    .dashboard-section {
+        margin-bottom: 18px;
+        padding-bottom: 18px;
+    }
+}
 
 

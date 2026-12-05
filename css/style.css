@@ -1808,5 +1808,15 @@ textarea:focus {
         padding-bottom: 18px;
     }
 }
+/* NOVA Bank - Responsive Dashboard Cards */
+@media (max-width: 576px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-cards > * {
+        width: 100%;
+    }
+}
 
 

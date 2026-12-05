@@ -1769,5 +1769,12 @@ button:disabled {
     box-shadow: none;
     transform: none;
 }
+/* NOVA Bank - Form Control Focus */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
 
 

@@ -1721,5 +1721,16 @@ textarea:focus-visible {
 .sidebar nav a:hover {
     background-color: rgba(59, 130, 246, 0.08);
 }
+/* NOVA Bank - Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
 
 

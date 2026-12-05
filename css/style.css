@@ -1762,5 +1762,12 @@ button:not(:disabled):hover {
 button:not(:disabled):active {
     transform: scale(0.98);
 }
+/* NOVA Bank - Disabled Button Styling */
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
 
 

@@ -1844,5 +1844,11 @@ textarea:focus {
 .transaction-table th {
     white-space: nowrap;
 }
+/* NOVA Bank - Transaction Amount Alignment */
+.transaction-table td:last-child {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
 
 

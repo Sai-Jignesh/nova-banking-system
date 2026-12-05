@@ -1829,5 +1829,10 @@ textarea:focus {
     align-self: flex-start;
     margin-bottom: 16px;
 }
+/* NOVA Bank - Dashboard Card Text */
+.overview-card p {
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
 
 

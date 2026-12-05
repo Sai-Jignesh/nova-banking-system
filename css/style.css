@@ -1818,5 +1818,11 @@ textarea:focus {
         width: 100%;
     }
 }
+/* NOVA Bank - Dashboard Card Alignment */
+.dashboard-cards > * {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
 
 

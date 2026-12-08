@@ -1890,5 +1890,12 @@ textarea:focus {
     letter-spacing: -0.02em;
     overflow-wrap: anywhere;
 }
+/* NOVA Bank - Account Balance Card Spacing */
+.account-card .account-balance,
+.account-card .balance-amount {
+    display: block;
+    margin-top: 8px;
+    line-height: 1.4;
+}
 
 

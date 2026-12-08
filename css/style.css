@@ -1870,5 +1870,14 @@ textarea:focus {
 .transaction-table tbody tr:last-child {
     border-bottom: none;
 }
+/* NOVA Bank - Transaction Table Cell Handling */
+.transaction-table td {
+    overflow-wrap: break-word;
+    min-width: 0;
+}
+
+.transaction-table td:first-child {
+    font-weight: 500;
+}
 
 

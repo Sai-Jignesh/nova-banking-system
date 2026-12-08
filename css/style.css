@@ -1862,5 +1862,13 @@ textarea:focus {
 .transaction-table tbody tr:nth-child(even) {
     background-color: #f8fafc;
 }
+/* NOVA Bank - Transaction Row Separation */
+.transaction-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.transaction-table tbody tr:last-child {
+    border-bottom: none;
+}
 
 

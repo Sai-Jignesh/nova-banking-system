@@ -1850,5 +1850,13 @@ textarea:focus {
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
+/* NOVA Bank - Transaction Table Headers */
+.transaction-table thead th {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #64748b;
+}
 
 

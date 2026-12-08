@@ -1879,5 +1879,16 @@ textarea:focus {
 .transaction-table td:first-child {
     font-weight: 500;
 }
+/* NOVA Bank - Transaction Row Hover Highlight */
+.transaction-table tbody tr:hover {
+    background-color: #eff6ff;
+}
+/* NOVA Bank - Account Balance Typography */
+.account-balance,
+.balance-amount {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+    overflow-wrap: anywhere;
+}
 
 

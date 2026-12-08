@@ -1858,5 +1858,9 @@ textarea:focus {
     text-transform: uppercase;
     color: #64748b;
 }
+/* NOVA Bank - Alternating Transaction Rows */
+.transaction-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
 
 

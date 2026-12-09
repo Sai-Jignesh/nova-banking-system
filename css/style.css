@@ -1916,5 +1916,16 @@ textarea:focus {
 .account-card > * {
     min-width: 0;
 }
+/* NOVA Bank - Responsive Account Cards */
+@media (max-width: 576px) {
+    .account-card {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .account-card .account-balance {
+        font-size: clamp(18px, 5vw, 24px);
+    }
+}
 
 

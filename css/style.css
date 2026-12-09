@@ -1962,5 +1962,9 @@ textarea:focus {
         #f8fafc 100%
     );
 }
+/* NOVA Bank - Account Card Hover Border */
+.account-card:hover {
+    border-color: #93c5fd;
+}
 
 

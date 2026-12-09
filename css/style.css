@@ -1948,5 +1948,10 @@ textarea:focus {
     color: #0f172a;
     font-variant-numeric: tabular-nums;
 }
+/* NOVA Bank - Account Card Border */
+.account-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
 
 

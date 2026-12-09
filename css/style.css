@@ -1966,5 +1966,12 @@ textarea:focus {
 .account-card:hover {
     border-color: #93c5fd;
 }
+/* NOVA Bank - Desktop Account Card Spacing */
+@media (min-width: 769px) {
+    .account-card {
+        padding: 22px;
+        gap: 14px;
+    }
+}
 
 

@@ -1941,5 +1941,12 @@ textarea:focus {
     line-height: 1.6;
     overflow-wrap: break-word;
 }
+/* NOVA Bank - Account Balance Emphasis */
+.account-card .account-balance,
+.account-card .balance-amount {
+    font-weight: 700;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+}
 
 

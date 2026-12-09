@@ -1973,5 +1973,10 @@ textarea:focus {
         gap: 14px;
     }
 }
+/* NOVA Bank - Account Card Accessibility */
+.account-card:focus-within {
+    outline: 2px solid #3b82f6;
+    outline-offset: 3px;
+}
 
 

@@ -1934,5 +1934,12 @@ textarea:focus {
     line-height: 1.4;
     letter-spacing: -0.01em;
 }
+/* NOVA Bank - Account Card Descriptions */
+.account-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
 
 

@@ -2008,5 +2008,13 @@ textarea:focus {
 .account-card > * {
     max-width: 100%;
 }
+/* NOVA Bank - Account Card Overflow Handling */
+.account-card {
+    overflow: hidden;
+}
 
+.account-card h3,
+.account-card p {
+    overflow-wrap: anywhere;
+}
 

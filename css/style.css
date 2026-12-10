@@ -1991,5 +1991,12 @@ textarea:focus {
     outline: 3px solid #2563eb;
     outline-offset: 4px;
 }
+/* NOVA Bank - Smooth Account Card Interaction */
+.account-card {
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
 
 

@@ -1986,5 +1986,10 @@ textarea:focus {
 .account-card p + .account-balance {
     margin-top: 12px;
 }
+/* NOVA Bank - Account Card Focus Visibility */
+.account-card:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+}
 
 

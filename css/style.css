@@ -2042,4 +2042,14 @@ textarea:focus {
     flex-shrink: 0;
     border-radius: 12px;
 }
+/* NOVA Bank - Account Card Icon Alignment */
+.account-card .account-icon {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.account-card .account-icon i {
+    width: 20px;
+    height: 20px;
+}
 

@@ -2052,4 +2052,12 @@ textarea:focus {
     width: 20px;
     height: 20px;
 }
+/* NOVA Bank - Account Icon Hover Feedback */
+.account-card .account-icon {
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.account-card:hover .account-icon {
+    transform: scale(1.05);
+}
 

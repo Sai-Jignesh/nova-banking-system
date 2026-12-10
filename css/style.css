@@ -2032,4 +2032,14 @@ textarea:focus {
         gap: 12px;
     }
 }
+/* NOVA Bank - Account Card Icon Consistency */
+.account-card .account-icon {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
 

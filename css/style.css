@@ -1998,5 +1998,15 @@ textarea:focus {
         box-shadow 0.2s ease,
         border-color 0.2s ease;
 }
+/* NOVA Bank - Account Card Layout Consistency */
+.account-card {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 150px;
+}
+
+.account-card > * {
+    max-width: 100%;
+}
 
 

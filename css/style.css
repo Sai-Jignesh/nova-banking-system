@@ -2060,4 +2060,9 @@ textarea:focus {
 .account-card:hover .account-icon {
     transform: scale(1.05);
 }
+/* NOVA Bank - Account Card Title Spacing */
+.account-card h3 {
+    margin-bottom: 8px;
+    overflow-wrap: break-word;
+}
 

@@ -2065,4 +2065,11 @@ textarea:focus {
     margin-bottom: 8px;
     overflow-wrap: break-word;
 }
+/* NOVA Bank - Account Balance Spacing */
+.account-card .account-balance,
+.account-card .balance-amount {
+    display: block;
+    margin-top: 10px;
+    line-height: 1.5;
+}
 

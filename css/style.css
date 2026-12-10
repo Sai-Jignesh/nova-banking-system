@@ -1978,5 +1978,13 @@ textarea:focus {
     outline: 2px solid #3b82f6;
     outline-offset: 3px;
 }
+/* NOVA Bank - Account Card Text Spacing */
+.account-card h3 + p {
+    margin-top: 6px;
+}
+
+.account-card p + .account-balance {
+    margin-top: 12px;
+}
 
 

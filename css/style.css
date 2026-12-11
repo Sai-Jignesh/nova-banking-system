@@ -2141,3 +2141,14 @@ textarea:focus {
         height: 36px;
     }
 }
+/* NOVA Bank - Medium Screen Account Cards */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .account-card {
+        padding: 20px;
+        min-width: 0;
+    }
+
+    .account-card .account-details {
+        gap: 10px;
+    }
+}

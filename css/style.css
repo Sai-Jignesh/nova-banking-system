@@ -2163,3 +2163,12 @@ textarea:focus {
 .account-card .account-details > * + * {
     margin-top: 6px;
 }
+/* NOVA Bank - Account Card Content Alignment */
+.account-card .account-details {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.account-card .account-details strong {
+    display: block;
+}

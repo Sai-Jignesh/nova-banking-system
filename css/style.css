@@ -2129,3 +2129,15 @@ textarea:focus {
         font-size: 13px;
     }
 }
+/* NOVA Bank - Compact Account Cards */
+@media (max-width: 380px) {
+    .account-card {
+        padding: 14px;
+        gap: 8px;
+    }
+
+    .account-card .account-icon {
+        width: 36px;
+        height: 36px;
+    }
+}

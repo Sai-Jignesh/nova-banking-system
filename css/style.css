@@ -2072,4 +2072,16 @@ textarea:focus {
     margin-top: 10px;
     line-height: 1.5;
 }
+/* NOVA Bank - Account Card Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+    .account-card,
+    .account-card .account-icon {
+        transition: none;
+    }
+
+    .account-card:hover,
+    .account-card:hover .account-icon {
+        transform: none;
+    }
+}
 

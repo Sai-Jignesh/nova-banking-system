@@ -2159,3 +2159,7 @@ textarea:focus {
         min-height: 130px;
     }
 }
+/* NOVA Bank - Account Card Inner Spacing */
+.account-card .account-details > * + * {
+    margin-top: 6px;
+}

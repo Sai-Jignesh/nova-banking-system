@@ -2119,3 +2119,13 @@ textarea:focus {
     color: #64748b;
     font-size: 12px;
 }
+/* NOVA Bank - Responsive Account Text */
+@media (max-width: 576px) {
+    .account-card h3 {
+        font-size: clamp(14px, 4vw, 16px);
+    }
+
+    .account-card .account-details {
+        font-size: 13px;
+    }
+}

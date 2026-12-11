@@ -2092,4 +2092,14 @@ textarea:focus {
 .account-card > .account-details {
     margin-top: 4px;
 }
+/* NOVA Bank - Account Card Content Spacing */
+.account-card .account-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
 
+.account-card .account-details > * {
+    margin-top: 0;
+    margin-bottom: 0;
+}

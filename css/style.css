@@ -2084,4 +2084,12 @@ textarea:focus {
         transform: none;
     }
 }
+/* NOVA Bank - Account Card Spacing Consistency */
+.account-card {
+    row-gap: 14px;
+}
+
+.account-card > .account-details {
+    margin-top: 4px;
+}
 

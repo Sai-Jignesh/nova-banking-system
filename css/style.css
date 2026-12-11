@@ -2109,3 +2109,13 @@ textarea:focus {
     color: #475569;
     overflow-wrap: break-word;
 }
+/* NOVA Bank - Account Card Text Hierarchy */
+.account-card .account-details strong {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.account-card .account-details small {
+    color: #64748b;
+    font-size: 12px;
+}

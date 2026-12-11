@@ -2152,3 +2152,10 @@ textarea:focus {
         gap: 10px;
     }
 }
+/* NOVA Bank - Landscape Mobile Account Cards */
+@media (max-width: 767px) and (orientation: landscape) {
+    .account-card {
+        padding: 16px;
+        min-height: 130px;
+    }
+}

@@ -2192,3 +2192,20 @@ textarea:focus {
         height: 18px;
     }
 }
+/* NOVA Bank - Print-Friendly Dashboard */
+@media print {
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .sidebar,
+    button {
+        display: none !important;
+    }
+
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+}

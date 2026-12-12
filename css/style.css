@@ -2223,3 +2223,20 @@ textarea:focus {
         border: 1px solid #d1d5db !important;
     }
 }
+/* NOVA Bank - Print Typography */
+@media print {
+    h1, h2, h3 {
+        color: #111827 !important;
+        page-break-after: avoid;
+    }
+
+    p, td, th {
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+
+    a {
+        color: #111827 !important;
+        text-decoration: none !important;
+    }
+}

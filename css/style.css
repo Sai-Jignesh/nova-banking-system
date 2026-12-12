@@ -2298,3 +2298,15 @@ textarea:focus {
         display: none !important;
     }
 }
+/* NOVA Bank - Print Page Break Handling */
+@media print {
+    h1, h2, h3 {
+        break-after: avoid;
+    }
+
+    .overview-card,
+    .account-card,
+    .transaction-table tr {
+        break-inside: avoid;
+    }
+}

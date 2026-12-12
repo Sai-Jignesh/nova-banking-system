@@ -2266,3 +2266,16 @@ textarea:focus {
         color: #111827 !important;
     }
 }
+/* NOVA Bank - Print Account Details */
+@media print {
+    .account-card .account-details {
+        color: #111827 !important;
+        line-height: 1.5;
+    }
+
+    .account-card .account-balance,
+    .account-card .balance-amount {
+        color: #000000 !important;
+        font-weight: 700;
+    }
+}

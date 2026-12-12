@@ -2252,3 +2252,17 @@ textarea:focus {
         break-inside: avoid;
     }
 }
+/* NOVA Bank - Print Table Readability */
+@media print {
+    .transaction-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .transaction-table th,
+    .transaction-table td {
+        border-bottom: 1px solid #d1d5db;
+        padding: 8px;
+        color: #111827 !important;
+    }
+}

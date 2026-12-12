@@ -2209,3 +2209,17 @@ textarea:focus {
         text-shadow: none !important;
     }
 }
+/* NOVA Bank - Dashboard Print Layout */
+@media print {
+    .dashboard-content {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 12px !important;
+    }
+
+    .overview-card,
+    .account-card {
+        break-inside: avoid;
+        border: 1px solid #d1d5db !important;
+    }
+}

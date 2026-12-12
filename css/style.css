@@ -2240,3 +2240,15 @@ textarea:focus {
         text-decoration: none !important;
     }
 }
+/* NOVA Bank - Print Page Margins */
+@media print {
+    @page {
+        size: A4;
+        margin: 16mm;
+    }
+
+    .account-card,
+    .overview-card {
+        break-inside: avoid;
+    }
+}

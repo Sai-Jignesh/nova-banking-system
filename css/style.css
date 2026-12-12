@@ -2279,3 +2279,16 @@ textarea:focus {
         font-weight: 700;
     }
 }
+/* NOVA Bank - Print Transaction Headers */
+@media print {
+    .transaction-table thead {
+        display: table-header-group;
+    }
+
+    .transaction-table th {
+        background: #f1f5f9 !important;
+        font-weight: 700;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

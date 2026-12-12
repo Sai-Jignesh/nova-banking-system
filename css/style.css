@@ -2292,3 +2292,9 @@ textarea:focus {
         print-color-adjust: exact;
     }
 }
+/* NOVA Bank - Print Quick Actions */
+@media print {
+    .quick-actions {
+        display: none !important;
+    }
+}

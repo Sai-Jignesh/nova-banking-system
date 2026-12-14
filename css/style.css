@@ -2373,3 +2373,13 @@ textarea::placeholder {
     opacity: 1;
     font-size: 13px;
 }
+/* NOVA Bank - Form Validation Feedback */
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+    border-color: #ef4444;
+}
+
+input:valid:not(:placeholder-shown),
+textarea:valid:not(:placeholder-shown) {
+    border-color: #22c55e;
+}

@@ -2343,3 +2343,11 @@ textarea:focus {
 ::-webkit-scrollbar-corner {
     background-color: #f1f5f9;
 }
+/* NOVA Bank - Dashboard Link Hover */
+a {
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #2563eb;
+}

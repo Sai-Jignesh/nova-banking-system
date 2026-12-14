@@ -2339,3 +2339,7 @@ textarea:focus {
         border-radius: 8px;
     }
 }
+/* NOVA Bank - Scrollbar Corner Styling */
+::-webkit-scrollbar-corner {
+    background-color: #f1f5f9;
+}

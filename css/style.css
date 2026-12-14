@@ -2328,3 +2328,14 @@ textarea:focus {
 ::-webkit-scrollbar-thumb:hover {
     background: #64748b;
 }
+/* NOVA Bank - Mobile Scrollbar */
+@media (max-width: 768px) {
+    ::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        border-radius: 8px;
+    }
+}

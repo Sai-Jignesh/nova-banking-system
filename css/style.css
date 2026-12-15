@@ -2437,3 +2437,9 @@ input[type="radio"] {
     cursor: pointer;
     vertical-align: middle;
 }
+/* NOVA Bank - Disabled Selection Controls */
+input[type="checkbox"]:disabled,
+input[type="radio"]:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}

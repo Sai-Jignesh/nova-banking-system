@@ -2421,3 +2421,11 @@ select {
 select:disabled {
     cursor: not-allowed;
 }
+/* NOVA Bank - Custom Checkbox Styling */
+input[type="checkbox"] {
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    vertical-align: middle;
+}

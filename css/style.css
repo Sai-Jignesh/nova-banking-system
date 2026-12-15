@@ -2392,3 +2392,9 @@ textarea:disabled {
     cursor: not-allowed;
     opacity: 0.8;
 }
+/* NOVA Bank - Form Control Hover */
+input:not(:disabled):hover,
+select:not(:disabled):hover,
+textarea:not(:disabled):hover {
+    border-color: #94a3b8;
+}

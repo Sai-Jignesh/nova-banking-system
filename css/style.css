@@ -2429,3 +2429,11 @@ input[type="checkbox"] {
     cursor: pointer;
     vertical-align: middle;
 }
+/* NOVA Bank - Custom Radio Button Styling */
+input[type="radio"] {
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    vertical-align: middle;
+}

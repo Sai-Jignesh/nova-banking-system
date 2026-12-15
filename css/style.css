@@ -2450,3 +2450,12 @@ input[type="radio"] {
     vertical-align: middle;
     margin-right: 6px;
 }
+/* NOVA Bank - Form Label Styling */
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}

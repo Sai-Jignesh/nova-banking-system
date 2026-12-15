@@ -2443,3 +2443,10 @@ input[type="radio"]:disabled {
     cursor: not-allowed;
     opacity: 0.5;
 }
+/* NOVA Bank - Selection Control Alignment */
+input[type="checkbox"],
+input[type="radio"] {
+    flex-shrink: 0;
+    vertical-align: middle;
+    margin-right: 6px;
+}

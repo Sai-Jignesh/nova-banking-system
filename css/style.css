@@ -2411,3 +2411,13 @@ textarea:focus-visible {
     outline: 2px solid #2563eb;
     outline-offset: 2px;
 }
+/* NOVA Bank - Select Dropdown Styling */
+select {
+    appearance: none;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+select:disabled {
+    cursor: not-allowed;
+}

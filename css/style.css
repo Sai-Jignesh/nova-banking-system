@@ -2398,3 +2398,9 @@ select:not(:disabled):hover,
 textarea:not(:disabled):hover {
     border-color: #94a3b8;
 }
+/* NOVA Bank - Form Control Transitions */
+input,
+select,
+textarea {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}

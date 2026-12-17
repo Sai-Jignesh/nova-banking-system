@@ -2559,3 +2559,17 @@ form h3 {
     line-height: 1.4;
     margin-bottom: 12px;
 }
+/* NOVA Bank - Form Fieldset Styling */
+form fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+form fieldset legend {
+    padding: 0 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 700;
+}

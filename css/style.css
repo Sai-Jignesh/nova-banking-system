@@ -2551,3 +2551,11 @@ label.required::after {
         min-width: 0;
     }
 }
+/* NOVA Bank - Form Section Headings */
+form h2,
+form h3 {
+    color: #0f172a;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}

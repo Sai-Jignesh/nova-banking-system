@@ -2492,3 +2492,11 @@ form fieldset {
     margin-top: 5px;
     font-weight: 500;
 }
+/* NOVA Bank - Form Success Messages */
+.success-message {
+    color: #15803d;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 5px;
+    font-weight: 500;
+}

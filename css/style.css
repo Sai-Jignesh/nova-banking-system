@@ -2472,3 +2472,15 @@ textarea {
     box-sizing: border-box;
     max-width: 100%;
 }
+/* NOVA Bank - Form Section Spacing */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+}

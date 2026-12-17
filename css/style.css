@@ -2500,3 +2500,11 @@ form fieldset {
     margin-top: 5px;
     font-weight: 500;
 }
+/* NOVA Bank - Form Helper Text */
+.form-helper {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 5px;
+}

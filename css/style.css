@@ -2537,3 +2537,17 @@ label.required::after {
 .form-group:last-child {
     margin-bottom: 0;
 }
+/* NOVA Bank - Mobile Form Spacing */
+@media (max-width: 576px) {
+    .form-group {
+        margin-bottom: 18px;
+        gap: 8px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        min-width: 0;
+    }
+}

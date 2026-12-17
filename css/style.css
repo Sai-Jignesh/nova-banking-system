@@ -2526,3 +2526,14 @@ label.required::after {
     color: #dc2626;
     font-weight: 700;
 }
+/* NOVA Bank - Form Field Grouping */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}

@@ -2508,3 +2508,9 @@ form fieldset {
     line-height: 1.6;
     margin-top: 5px;
 }
+/* NOVA Bank - Required Field Indicators */
+label.required::after {
+    content: " *";
+    color: #dc2626;
+    font-weight: 700;
+}

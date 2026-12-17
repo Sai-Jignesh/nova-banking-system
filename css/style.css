@@ -2459,3 +2459,16 @@ label {
     font-weight: 600;
     line-height: 1.5;
 }
+/* NOVA Bank - Form Field Spacing */
+label + input,
+label + select,
+label + textarea {
+    margin-top: 4px;
+}
+
+input,
+select,
+textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+}

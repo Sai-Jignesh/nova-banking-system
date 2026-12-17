@@ -2514,3 +2514,15 @@ label.required::after {
     color: #dc2626;
     font-weight: 700;
 }
+/* NOVA Bank - Required Field Indicators */
+label.required::after {
+    content: " *";
+    color: #dc2626;
+    font-weight: 700;
+}
+/* NOVA Bank - Required Field Indicators */
+label.required::after {
+    content: " *";
+    color: #dc2626;
+    font-weight: 700;
+}

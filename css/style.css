@@ -2717,3 +2717,12 @@ table td {
     padding: 14px 16px;
     vertical-align: middle;
 }
+/* NOVA Bank - Table Border Consistency */
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+table tbody tr:not(:last-child) td {
+    border-bottom: 1px solid #f1f5f9;
+}

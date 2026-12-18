@@ -2584,3 +2584,15 @@ form fieldset legend {
         font-size: 13px;
     }
 }
+/* NOVA Bank - Form Submit Button */
+form button[type="submit"] {
+    min-height: 42px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover:not(:disabled) {
+    filter: brightness(0.94);
+}

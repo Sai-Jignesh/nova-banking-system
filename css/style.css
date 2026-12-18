@@ -2611,3 +2611,11 @@ form button[type="reset"] {
 form button[type="reset"]:hover {
     background: #f1f5f9;
 }
+/* NOVA Bank - Form Action Button Layout */
+.form-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}

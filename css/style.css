@@ -2663,3 +2663,10 @@ form .error-message {
     border: 1px solid #fecaca;
     border-radius: 8px;
 }
+/* NOVA Bank - Disabled Form Buttons */
+form button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}

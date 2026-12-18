@@ -2573,3 +2573,14 @@ form fieldset legend {
     font-size: 14px;
     font-weight: 700;
 }
+/* NOVA Bank - Responsive Form Fieldsets */
+@media (max-width: 576px) {
+    form fieldset {
+        padding: 14px;
+        margin-bottom: 14px;
+    }
+
+    form fieldset legend {
+        font-size: 13px;
+    }
+}

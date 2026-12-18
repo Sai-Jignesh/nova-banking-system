@@ -2631,3 +2631,13 @@ form button[type="reset"]:hover {
         width: 100%;
     }
 }
+/* NOVA Bank - Desktop Form Actions */
+@media (min-width: 577px) {
+    .form-actions {
+        justify-content: flex-end;
+    }
+
+    .form-actions button {
+        min-width: 120px;
+    }
+}

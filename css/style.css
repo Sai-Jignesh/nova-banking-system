@@ -2670,3 +2670,11 @@ form button:disabled {
     box-shadow: none;
     transform: none;
 }
+/* NOVA Bank - Keyboard Focus Visibility */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+}

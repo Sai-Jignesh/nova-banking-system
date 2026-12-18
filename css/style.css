@@ -2703,3 +2703,11 @@ table tbody tr {
 table tbody tr:hover {
     background-color: #f8fafc;
 }
+/* NOVA Bank - Table Header Styling */
+table thead th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}

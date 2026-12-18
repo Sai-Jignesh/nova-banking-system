@@ -2683,3 +2683,9 @@ textarea:focus-visible {
     background: #dbeafe;
     color: #1e3a8a;
 }
+/* NOVA Bank - Input Placeholder Styling */
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}

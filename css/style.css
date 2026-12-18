@@ -2711,3 +2711,9 @@ table thead th {
     letter-spacing: 0.04em;
     text-transform: uppercase;
 }
+/* NOVA Bank - Table Cell Spacing */
+table th,
+table td {
+    padding: 14px 16px;
+    vertical-align: middle;
+}

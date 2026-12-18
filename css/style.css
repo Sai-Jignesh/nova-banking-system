@@ -2596,3 +2596,18 @@ form button[type="submit"] {
 form button[type="submit"]:hover:not(:disabled) {
     filter: brightness(0.94);
 }
+/* NOVA Bank - Form Reset Button */
+form button[type="reset"] {
+    min-height: 42px;
+    padding: 10px 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #475569;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button[type="reset"]:hover {
+    background: #f1f5f9;
+}

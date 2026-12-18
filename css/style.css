@@ -2738,3 +2738,11 @@ table tbody tr:not(:last-child) td {
         -webkit-overflow-scrolling: touch;
     }
 }
+/* NOVA Bank - Button Hover Feedback */
+button:not(:disabled) {
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:not(:disabled):hover {
+    filter: brightness(0.96);
+}

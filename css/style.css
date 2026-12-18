@@ -2726,3 +2726,15 @@ table {
 table tbody tr:not(:last-child) td {
     border-bottom: 1px solid #f1f5f9;
 }
+/* NOVA Bank - Table Responsive Layout */
+@media (max-width: 768px) {
+    table {
+        min-width: 600px;
+    }
+
+    .table-container {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}

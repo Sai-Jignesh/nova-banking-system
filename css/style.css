@@ -2678,3 +2678,8 @@ textarea:focus-visible {
     outline: 2px solid #2563eb;
     outline-offset: 3px;
 }
+/* NOVA Bank - Text Selection */
+::selection {
+    background: #dbeafe;
+    color: #1e3a8a;
+}

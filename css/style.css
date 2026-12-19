@@ -2941,3 +2941,12 @@ html {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Mobile Navigation Readability */
+@media (max-width: 600px) {
+    nav a {
+        font-size: 0.9rem;
+        line-height: 1.4;
+        min-height: 40px;
+        box-sizing: border-box;
+    }
+}

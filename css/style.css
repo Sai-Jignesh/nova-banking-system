@@ -2812,3 +2812,10 @@ a {
 a:hover {
     color: #2563eb;
 }
+/* NOVA Bank - Image Loading Appearance */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    background-color: #f8fafc;
+}

@@ -2867,3 +2867,10 @@ html {
         padding: 10px 16px;
     }
 }
+/* NOVA Bank - Mobile Navigation Spacing */
+@media (max-width: 600px) {
+    nav a {
+        padding: 10px 12px;
+        margin-bottom: 4px;
+    }
+}

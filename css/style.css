@@ -2790,3 +2790,12 @@ input[type="range"] {
     cursor: pointer;
     width: 100%;
 }
+/* NOVA Bank - Dropdown Styling */
+select {
+    cursor: pointer;
+    color: #334155;
+}
+
+select:focus-visible {
+    border-color: #2563eb;
+}

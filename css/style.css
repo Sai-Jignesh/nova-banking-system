@@ -2799,3 +2799,8 @@ select {
 select:focus-visible {
     border-color: #2563eb;
 }
+/* NOVA Bank - Textarea Resizing */
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}

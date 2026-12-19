@@ -2760,3 +2760,11 @@ textarea:disabled {
     cursor: not-allowed;
     opacity: 0.8;
 }
+/* NOVA Bank - Checkbox Styling */
+input[type="checkbox"] {
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    vertical-align: middle;
+}

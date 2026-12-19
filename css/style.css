@@ -2847,3 +2847,16 @@ html {
         margin: 0;
     }
 }
+/* NOVA Bank - Mobile Form Spacing */
+@media (max-width: 600px) {
+    form {
+        gap: 12px;
+    }
+
+    form input,
+    form select,
+    form textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

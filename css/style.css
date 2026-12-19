@@ -2746,3 +2746,8 @@ button:not(:disabled) {
 button:not(:disabled):hover {
     filter: brightness(0.96);
 }
+/* NOVA Bank - Button Active Feedback */
+button:not(:disabled):active {
+    transform: scale(0.98);
+    filter: brightness(0.92);
+}

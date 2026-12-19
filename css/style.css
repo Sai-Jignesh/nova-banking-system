@@ -2963,3 +2963,12 @@ html {
         overflow-wrap: anywhere;
     }
 }
+/* NOVA Bank - Mobile Transaction Amounts */
+@media (max-width: 600px) {
+    .amount,
+    .transaction-amount {
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+    }
+}

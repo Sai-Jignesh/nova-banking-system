@@ -2931,3 +2931,13 @@ html {
         margin-top: 20px;
     }
 }
+/* NOVA Bank - Mobile Sidebar Link Spacing */
+@media (max-width: 600px) {
+    aside a {
+        display: flex;
+        align-items: center;
+        min-height: 42px;
+        padding: 8px 12px;
+        box-sizing: border-box;
+    }
+}

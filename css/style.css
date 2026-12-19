@@ -2925,3 +2925,9 @@ html {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Mobile Section Spacing */
+@media (max-width: 600px) {
+    section + section {
+        margin-top: 20px;
+    }
+}

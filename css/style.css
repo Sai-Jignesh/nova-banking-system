@@ -2860,3 +2860,10 @@ html {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Mobile Button Usability */
+@media (max-width: 600px) {
+    button {
+        min-height: 42px;
+        padding: 10px 16px;
+    }
+}

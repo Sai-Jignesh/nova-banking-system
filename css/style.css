@@ -2972,3 +2972,12 @@ html {
         white-space: nowrap;
     }
 }
+/* NOVA Bank - Mobile Dashboard Metrics */
+@media (max-width: 600px) {
+    .metric-value,
+    .balance-amount {
+        font-size: clamp(1.25rem, 5vw, 1.75rem);
+        font-weight: 700;
+        overflow-wrap: anywhere;
+    }
+}

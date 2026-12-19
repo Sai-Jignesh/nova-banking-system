@@ -2981,3 +2981,11 @@ html {
         overflow-wrap: anywhere;
     }
 }
+/* NOVA Bank - Mobile Transaction Descriptions */
+@media (max-width: 600px) {
+    .transaction-description {
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 1.45;
+    }
+}

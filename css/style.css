@@ -2917,3 +2917,11 @@ html {
         object-fit: contain;
     }
 }
+/* NOVA Bank - Mobile Page Padding */
+@media (max-width: 600px) {
+    main {
+        padding-left: 14px;
+        padding-right: 14px;
+        box-sizing: border-box;
+    }
+}

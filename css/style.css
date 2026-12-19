@@ -2950,3 +2950,16 @@ html {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Mobile Overflow Handling */
+@media (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    pre,
+    code {
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-wrap: anywhere;
+    }
+}

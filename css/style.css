@@ -2819,3 +2819,13 @@ img {
     height: auto;
     background-color: #f8fafc;
 }
+/* NOVA Bank - Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

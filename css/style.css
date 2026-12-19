@@ -2804,3 +2804,11 @@ textarea {
     min-height: 100px;
     resize: vertical;
 }
+/* NOVA Bank - Link Hover Feedback */
+a {
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #2563eb;
+}

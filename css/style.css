@@ -2900,3 +2900,12 @@ html {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Mobile Table Readability */
+@media (max-width: 600px) {
+    table th,
+    table td {
+        padding: 10px 12px;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+}

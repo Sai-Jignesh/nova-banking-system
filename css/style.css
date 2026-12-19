@@ -2874,3 +2874,14 @@ html {
         margin-bottom: 4px;
     }
 }
+/* NOVA Bank - Mobile Heading Spacing */
+@media (max-width: 600px) {
+    h1 {
+        font-size: clamp(1.5rem, 5vw, 2rem);
+        line-height: 1.25;
+    }
+
+    h2 {
+        line-height: 1.3;
+    }
+}

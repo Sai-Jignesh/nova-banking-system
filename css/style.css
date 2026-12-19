@@ -2909,3 +2909,11 @@ html {
         white-space: nowrap;
     }
 }
+/* NOVA Bank - Mobile Image Presentation */
+@media (max-width: 600px) {
+    img {
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}

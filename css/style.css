@@ -2829,3 +2829,21 @@ html {
         scroll-behavior: auto;
     }
 }
+/* NOVA Bank - Print Layout */
+@media print {
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    button,
+    nav,
+    aside {
+        display: none !important;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+}

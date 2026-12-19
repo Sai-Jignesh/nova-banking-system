@@ -2776,3 +2776,17 @@ input[type="radio"] {
     cursor: pointer;
     vertical-align: middle;
 }
+/* NOVA Bank - Form Label Styling */
+form label {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #334155;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+/* NOVA Bank - Range Slider Styling */
+input[type="range"] {
+    accent-color: #2563eb;
+    cursor: pointer;
+    width: 100%;
+}

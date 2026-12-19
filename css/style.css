@@ -2892,3 +2892,11 @@ html {
         overflow-wrap: break-word;
     }
 }
+/* NOVA Bank - Mobile Card Spacing */
+@media (max-width: 600px) {
+    .card {
+        padding: 16px;
+        margin-bottom: 14px;
+        box-sizing: border-box;
+    }
+}

@@ -3054,3 +3054,13 @@ html {
         min-width: 0;
     }
 }
+/* NOVA Bank - Mobile Content Alignment */
+@media (max-width: 600px) {
+    .dashboard-content {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        box-sizing: border-box;
+    }
+}

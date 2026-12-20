@@ -3113,3 +3113,9 @@ html {
 ::-webkit-scrollbar-thumb:hover {
     background: #94a3b8;
 }
+/* NOVA Bank - Navigation Focus Visibility */
+nav a:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+    border-radius: 6px;
+}

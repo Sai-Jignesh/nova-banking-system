@@ -2989,3 +2989,12 @@ html {
         line-height: 1.45;
     }
 }
+/* NOVA Bank - Mobile Account Card Layout */
+@media (max-width: 600px) {
+    .account-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        overflow-wrap: break-word;
+    }
+}

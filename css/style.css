@@ -3080,3 +3080,10 @@ html {
         padding-bottom: 24px;
     }
 }
+/* NOVA Bank - Mobile Transaction List */
+@media (max-width: 600px) {
+    .transaction-list > * {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+}

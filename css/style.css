@@ -3064,3 +3064,12 @@ html {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Mobile Touch Targets */
+@media (max-width: 600px) {
+    nav a {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        padding: 10px 14px;
+    }
+}

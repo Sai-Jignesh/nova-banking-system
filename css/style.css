@@ -3033,3 +3033,12 @@ html {
         min-width: 0;
     }
 }
+/* NOVA Bank - Mobile Balance Alignment */
+@media (max-width: 600px) {
+    .account-card .balance,
+    .account-card .balance-amount {
+        text-align: left;
+        font-variant-numeric: tabular-nums;
+        overflow-wrap: anywhere;
+    }
+}

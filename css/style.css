@@ -3129,3 +3129,12 @@ a:focus-visible {
 a:focus:not(:focus-visible) {
     outline: none;
 }
+/* NOVA Bank - Card Hover Feedback */
+.card {
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}

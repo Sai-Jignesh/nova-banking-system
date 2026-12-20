@@ -3119,3 +3119,13 @@ nav a:focus-visible {
     outline-offset: 3px;
     border-radius: 6px;
 }
+/* NOVA Bank - Link Accessibility */
+a:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+a:focus:not(:focus-visible) {
+    outline: none;
+}

@@ -2998,3 +2998,15 @@ html {
         overflow-wrap: break-word;
     }
 }
+/* NOVA Bank - Mobile Quick Actions */
+@media (max-width: 600px) {
+    .quick-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .quick-actions > * {
+        min-width: 0;
+    }
+}

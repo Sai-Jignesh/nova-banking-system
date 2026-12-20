@@ -3073,3 +3073,10 @@ html {
         padding: 10px 14px;
     }
 }
+/* NOVA Bank - Mobile Dashboard Spacing */
+@media (max-width: 600px) {
+    .dashboard {
+        gap: 18px;
+        padding-bottom: 24px;
+    }
+}

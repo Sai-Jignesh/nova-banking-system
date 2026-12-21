@@ -3174,3 +3174,8 @@ a:focus:not(:focus-visible) {
         font-size: 1rem;
     }
 }
+/* NOVA Bank - Card Keyboard Focus */
+.card:focus-within {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}

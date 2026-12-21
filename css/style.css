@@ -3144,3 +3144,7 @@ a:focus:not(:focus-visible) {
     border-radius: 12px;
     box-sizing: border-box;
 }
+/* NOVA Bank - Card Content Spacing */
+.card > * + * {
+    margin-top: 12px;
+}

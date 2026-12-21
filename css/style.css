@@ -3179,3 +3179,15 @@ a:focus:not(:focus-visible) {
     outline: 2px solid #93c5fd;
     outline-offset: 2px;
 }
+/* NOVA Bank - Accessible Card Hover */
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}
+
+@media (hover: none) {
+    .card:hover {
+        box-shadow: none;
+    }
+}

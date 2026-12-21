@@ -3156,3 +3156,9 @@ a:focus:not(:focus-visible) {
     line-height: 1.35;
     margin-bottom: 8px;
 }
+/* NOVA Bank - Card Text Readability */
+.card p {
+    color: #64748b;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+}

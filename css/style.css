@@ -3227,3 +3227,10 @@ section + section {
     border-top: 1px solid #f1f5f9;
     padding-top: 20px;
 }
+/* NOVA Bank - Dashboard Heading Alignment */
+section > h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}

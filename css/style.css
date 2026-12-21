@@ -3191,3 +3191,9 @@ a:focus:not(:focus-visible) {
         box-shadow: none;
     }
 }
+/* NOVA Bank - Card Visual Consistency */
+.card {
+    background-color: #ffffff;
+    color: #1e293b;
+    overflow-wrap: break-word;
+}

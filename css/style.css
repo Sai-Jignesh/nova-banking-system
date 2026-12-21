@@ -3197,3 +3197,11 @@ a:focus:not(:focus-visible) {
     color: #1e293b;
     overflow-wrap: break-word;
 }
+/* NOVA Bank - Card Shadow Consistency */
+.card {
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}

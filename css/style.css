@@ -3252,3 +3252,13 @@ section + section {
         padding-top: 16px;
     }
 }
+/* NOVA Bank - Overview Card Alignment */
+.overview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.overview-cards > * {
+    min-width: 0;
+}

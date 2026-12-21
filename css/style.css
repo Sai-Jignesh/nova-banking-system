@@ -3213,3 +3213,12 @@ section > h2 {
     letter-spacing: -0.02em;
     margin-bottom: 16px;
 }
+/* NOVA Bank - Dashboard Section Spacing */
+section {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+section + section {
+    margin-top: 16px;
+}

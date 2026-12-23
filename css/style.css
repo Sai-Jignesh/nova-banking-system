@@ -3301,3 +3301,12 @@ section + section {
         font-size: 1.25rem;
     }
 }
+/* NOVA Bank - Overview Card Spacing */
+.overview-cards > * {
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.overview-cards > * h3 {
+    margin-bottom: 10px;
+}

@@ -3290,3 +3290,14 @@ section + section {
     font-weight: 700;
     font-variant-numeric: tabular-nums;
 }
+/* NOVA Bank - Mobile Overview Typography */
+@media (max-width: 600px) {
+    .overview-cards h3 {
+        font-size: 0.8rem;
+    }
+
+    .overview-cards .amount,
+    .overview-cards .value {
+        font-size: 1.25rem;
+    }
+}

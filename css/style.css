@@ -3333,3 +3333,15 @@ section + section {
     border-radius: 12px;
     background-color: #ffffff;
 }
+/* NOVA Bank - Responsive Overview Card Spacing */
+@media (max-width: 700px) {
+    .overview-cards > * {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    .overview-cards {
+        gap: 10px;
+    }
+}

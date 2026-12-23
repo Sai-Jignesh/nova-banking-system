@@ -3353,3 +3353,14 @@ section + section {
     letter-spacing: -0.02em;
     overflow-wrap: anywhere;
 }
+/* NOVA Bank - Overview Card Accessibility */
+.overview-cards > *:focus-within {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+@media (prefers-contrast: more) {
+    .overview-cards > * {
+        border: 2px solid currentColor;
+    }
+}

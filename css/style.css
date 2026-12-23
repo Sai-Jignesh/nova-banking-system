@@ -3386,3 +3386,11 @@ section + section {
 .account-card > * {
     min-width: 0;
 }
+/* NOVA Bank - Account Card Heading */
+.account-card h3 {
+    color: #1e293b;
+    font-size: 1rem;
+    font-weight: 650;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}

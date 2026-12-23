@@ -3375,3 +3375,14 @@ section + section {
 .overview-cards > * h3 {
     margin: 0;
 }
+/* NOVA Bank - Account Card Layout */
+.account-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+}
+
+.account-card > * {
+    min-width: 0;
+}

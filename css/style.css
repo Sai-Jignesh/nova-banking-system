@@ -3327,3 +3327,9 @@ section + section {
         transition: none;
     }
 }
+/* NOVA Bank - Overview Card Borders */
+.overview-cards > * {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background-color: #ffffff;
+}

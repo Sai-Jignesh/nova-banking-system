@@ -3364,3 +3364,14 @@ section + section {
         border: 2px solid currentColor;
     }
 }
+/* NOVA Bank - Overview Card Content Hierarchy */
+.overview-cards > * {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.overview-cards > * h3 {
+    margin: 0;
+}

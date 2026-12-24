@@ -3531,3 +3531,10 @@ section + section {
     box-shadow: none;
     transform: none;
 }
+/* NOVA Bank - Quick Action Text Readability */
+.quick-actions button {
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: left;
+}

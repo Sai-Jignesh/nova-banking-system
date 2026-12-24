@@ -3432,3 +3432,10 @@ section + section {
         transition: none;
     }
 }
+/* NOVA Bank - Account Card Styling */
+.account-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+}

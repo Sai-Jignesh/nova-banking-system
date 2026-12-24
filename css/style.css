@@ -3394,3 +3394,12 @@ section + section {
     line-height: 1.4;
     margin-bottom: 4px;
 }
+/* NOVA Bank - Account Balance Presentation */
+.account-card .balance,
+.account-card .balance-amount {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.35;
+}

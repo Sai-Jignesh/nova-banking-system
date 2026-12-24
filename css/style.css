@@ -3570,3 +3570,13 @@ section + section {
     background: #fee2e2;
     color: #991b1b;
 }
+/* NOVA Bank - Transaction Amount Colors */
+.transaction-amount.income {
+    color: #15803d;
+    font-weight: 600;
+}
+
+.transaction-amount.expense {
+    color: #dc2626;
+    font-weight: 600;
+}

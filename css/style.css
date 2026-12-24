@@ -3516,3 +3516,11 @@ section + section {
         padding: 12px 16px;
     }
 }
+/* NOVA Bank - Quick Action Icon Alignment */
+.quick-actions button i,
+.quick-actions button svg {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+}

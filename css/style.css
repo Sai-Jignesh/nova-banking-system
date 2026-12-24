@@ -3610,3 +3610,13 @@ section + section {
         margin-left: auto;
     }
 }
+/* NOVA Bank - Transaction Row Hover */
+.transaction-list .transaction-row {
+    transition: background-color 0.2s ease;
+}
+
+@media (hover: hover) {
+    .transaction-list .transaction-row:hover {
+        background-color: #f8fafc;
+    }
+}

@@ -3403,3 +3403,15 @@ section + section {
     font-variant-numeric: tabular-nums;
     line-height: 1.35;
 }
+/* NOVA Bank - Responsive Account Cards */
+@media (max-width: 600px) {
+    .account-card {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .account-card .balance,
+    .account-card .balance-amount {
+        font-size: 1.2rem;
+    }
+}

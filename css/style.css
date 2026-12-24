@@ -3538,3 +3538,8 @@ section + section {
     line-height: 1.4;
     text-align: left;
 }
+/* NOVA Bank - Quick Action Active Feedback */
+.quick-actions button:active:not(:disabled) {
+    transform: scale(0.98);
+    background-color: #dbeafe;
+}

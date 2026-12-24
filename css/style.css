@@ -3482,3 +3482,18 @@ section + section {
     min-height: 44px;
     box-sizing: border-box;
 }
+/* NOVA Bank - Quick Action Hover */
+.quick-actions button {
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quick-actions button:hover:not(:disabled) {
+    background-color: #eff6ff;
+    box-shadow: 0 3px 10px rgba(37, 99, 235, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .quick-actions button {
+        transition: none;
+    }
+}

@@ -3503,3 +3503,16 @@ section + section {
     outline-offset: 3px;
     border-radius: 8px;
 }
+/* NOVA Bank - Mobile Quick Action Buttons */
+@media (max-width: 480px) {
+    .quick-actions {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .quick-actions button {
+        width: 100%;
+        justify-content: flex-start;
+        padding: 12px 16px;
+    }
+}

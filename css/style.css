@@ -3624,3 +3624,10 @@ section + section {
 .transaction-list .transaction-row + .transaction-row {
     border-top: 1px solid #f1f5f9;
 }
+/* NOVA Bank - Transaction List Typography */
+.transaction-list {
+    color: #334155;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+}

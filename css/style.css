@@ -3450,3 +3450,15 @@ section + section {
     color: #334155;
     font-weight: 600;
 }
+/* NOVA Bank - Account Card Mobile Spacing */
+@media (max-width: 480px) {
+    .account-card {
+        padding: 12px;
+        border-radius: 10px;
+        gap: 8px;
+    }
+
+    .account-card p {
+        font-size: 0.82rem;
+    }
+}

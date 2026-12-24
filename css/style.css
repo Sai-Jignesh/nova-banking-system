@@ -3462,3 +3462,14 @@ section + section {
         font-size: 0.82rem;
     }
 }
+/* NOVA Bank - Account Card Focus Accessibility */
+.account-card:focus-within {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .account-card {
+        scroll-behavior: auto;
+    }
+}

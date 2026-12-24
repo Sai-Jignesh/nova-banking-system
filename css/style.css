@@ -3524,3 +3524,10 @@ section + section {
     height: 18px;
     vertical-align: middle;
 }
+/* NOVA Bank - Quick Action Disabled State */
+.quick-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}

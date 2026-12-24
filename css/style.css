@@ -3587,3 +3587,14 @@ section + section {
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
+/* NOVA Bank - Transaction Row Alignment */
+.transaction-list .transaction-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.transaction-list .transaction-row > * {
+    min-width: 0;
+}

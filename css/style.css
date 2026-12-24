@@ -3439,3 +3439,14 @@ section + section {
     border-radius: 12px;
     overflow: hidden;
 }
+/* NOVA Bank - Account Card Text Hierarchy */
+.account-card p {
+    color: #64748b;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.account-card strong {
+    color: #334155;
+    font-weight: 600;
+}

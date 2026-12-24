@@ -3543,3 +3543,15 @@ section + section {
     transform: scale(0.98);
     background-color: #dbeafe;
 }
+/* NOVA Bank - Transaction Status Badges */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+}

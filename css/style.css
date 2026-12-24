@@ -3620,3 +3620,7 @@ section + section {
         background-color: #f8fafc;
     }
 }
+/* NOVA Bank - Transaction Row Separators */
+.transaction-list .transaction-row + .transaction-row {
+    border-top: 1px solid #f1f5f9;
+}

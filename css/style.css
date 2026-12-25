@@ -3787,3 +3787,11 @@ section + section {
     border: 1px dashed #cbd5e1;
     border-radius: 10px;
 }
+/* NOVA Bank - Transaction Filter Result Count */
+.filter-result-count {
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin: 8px 0 14px;
+    font-variant-numeric: tabular-nums;
+}

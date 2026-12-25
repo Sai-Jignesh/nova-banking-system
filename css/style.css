@@ -3830,3 +3830,11 @@ section + section {
     border: 1px solid #e2e8f0;
     border-radius: 12px;
 }
+/* NOVA Bank - Responsive Filter Spacing */
+@media (max-width: 600px) {
+    .transaction-filters {
+        padding: 12px;
+        border-radius: 10px;
+        margin-bottom: 16px;
+    }
+}

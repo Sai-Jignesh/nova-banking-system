@@ -3806,3 +3806,11 @@ section + section {
     background: #f1f5f9;
     border-color: #94a3b8;
 }
+/* NOVA Bank - Mobile Filter Labels */
+@media (max-width: 600px) {
+    .transaction-filters label {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 0.85rem;
+    }
+}

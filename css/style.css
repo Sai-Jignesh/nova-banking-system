@@ -3642,3 +3642,10 @@ section + section {
         gap: 10px;
     }
 }
+/* NOVA Bank - Transaction Status Alignment */
+.transaction-list .status-badge {
+    vertical-align: middle;
+    flex-shrink: 0;
+    min-width: 64px;
+    text-align: center;
+}

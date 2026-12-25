@@ -3883,3 +3883,14 @@ section + section {
         width: 100%;
     }
 }
+/* NOVA Bank - Filter Panel Visual Hierarchy */
+.transaction-filters h3 {
+    color: #0f172a;
+    letter-spacing: -0.01em;
+}
+
+.transaction-filters label {
+    display: inline-block;
+    color: #475569;
+    font-weight: 600;
+}

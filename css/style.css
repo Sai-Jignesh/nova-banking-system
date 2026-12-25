@@ -3777,3 +3777,13 @@ section + section {
     outline: 2px solid #2563eb;
     outline-offset: 3px;
 }
+/* NOVA Bank - Transaction Filter Empty Results */
+.filter-empty-state {
+    padding: 24px 16px;
+    margin-top: 12px;
+    text-align: center;
+    color: #64748b;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+}

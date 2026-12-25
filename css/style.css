@@ -3865,3 +3865,10 @@ section + section {
         transition: none;
     }
 }
+/* NOVA Bank - Transaction Filter Heading */
+.transaction-filters h3 {
+    color: #1e293b;
+    font-size: 1rem;
+    font-weight: 650;
+    margin: 0 0 12px;
+}

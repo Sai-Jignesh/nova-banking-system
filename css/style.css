@@ -3691,3 +3691,18 @@ section + section {
         animation: none;
     }
 }
+/* NOVA Bank - Transaction Filter Controls */
+.transaction-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.transaction-filters input,
+.transaction-filters select {
+    min-width: 140px;
+    max-width: 100%;
+    box-sizing: border-box;
+}

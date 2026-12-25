@@ -3760,3 +3760,13 @@ section + section {
 .transaction-filters button:hover:not(:disabled) {
     background: #1d4ed8;
 }
+/* NOVA Bank - Transaction Filter Alignment */
+.transaction-filters > * {
+    flex: 0 1 auto;
+}
+
+.transaction-filters label {
+    color: #475569;
+    font-size: 0.875rem;
+    font-weight: 600;
+}

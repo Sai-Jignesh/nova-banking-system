@@ -3649,3 +3649,10 @@ section + section {
     min-width: 64px;
     text-align: center;
 }
+/* NOVA Bank - Transaction Amount Alignment */
+.transaction-list .transaction-amount {
+    display: inline-block;
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}

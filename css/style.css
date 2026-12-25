@@ -3872,3 +3872,14 @@ section + section {
     font-weight: 650;
     margin: 0 0 12px;
 }
+/* NOVA Bank - Mobile Filter Panel Layout */
+@media (max-width: 600px) {
+    .transaction-filters h3 {
+        font-size: 0.95rem;
+        margin-bottom: 10px;
+    }
+
+    .transaction-filters > * {
+        width: 100%;
+    }
+}

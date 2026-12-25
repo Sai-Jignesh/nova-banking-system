@@ -3656,3 +3656,13 @@ section + section {
     white-space: nowrap;
     font-variant-numeric: tabular-nums;
 }
+/* NOVA Bank - Transaction Empty State */
+.transaction-empty {
+    padding: 32px 16px;
+    text-align: center;
+    color: #64748b;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    line-height: 1.6;
+}

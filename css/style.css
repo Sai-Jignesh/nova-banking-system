@@ -3846,3 +3846,10 @@ section + section {
     font-size: 0.875rem;
     box-sizing: border-box;
 }
+/* NOVA Bank - Responsive Filter Buttons */
+@media (max-width: 600px) {
+    .transaction-filters button {
+        width: 100%;
+        min-height: 44px;
+    }
+}

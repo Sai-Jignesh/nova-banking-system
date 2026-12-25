@@ -3814,3 +3814,12 @@ section + section {
         font-size: 0.85rem;
     }
 }
+/* NOVA Bank - Disabled Transaction Filters */
+.transaction-filters input:disabled,
+.transaction-filters select:disabled,
+.transaction-filters button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    background-color: #f1f5f9;
+    border-color: #e2e8f0;
+}

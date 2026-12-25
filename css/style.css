@@ -3666,3 +3666,28 @@ section + section {
     border-radius: 10px;
     line-height: 1.6;
 }
+/* NOVA Bank - Transaction Loading State */
+.transaction-loading {
+    padding: 24px 16px;
+    text-align: center;
+    color: #64748b;
+    background: #f8fafc;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    animation: loadingPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes loadingPulse {
+    0%, 100% {
+        opacity: 0.65;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .transaction-loading {
+        animation: none;
+    }
+}

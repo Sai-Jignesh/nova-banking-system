@@ -3795,3 +3795,14 @@ section + section {
     margin: 8px 0 14px;
     font-variant-numeric: tabular-nums;
 }
+/* NOVA Bank - Transaction Filter Reset Button */
+.transaction-filters button[type="reset"] {
+    background: #ffffff;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.transaction-filters button[type="reset"]:hover:not(:disabled) {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}

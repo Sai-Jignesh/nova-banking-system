@@ -3720,3 +3720,17 @@ section + section {
         min-width: 0;
     }
 }
+/* NOVA Bank - Transaction Search Input */
+.transaction-filters input[type="search"] {
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #1e293b;
+    outline-offset: 2px;
+}
+
+.transaction-filters input[type="search"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}

@@ -3838,3 +3838,11 @@ section + section {
         margin-bottom: 16px;
     }
 }
+/* NOVA Bank - Filter Input Consistency */
+.transaction-filters input,
+.transaction-filters select {
+    min-height: 40px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    box-sizing: border-box;
+}

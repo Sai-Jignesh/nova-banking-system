@@ -3744,3 +3744,19 @@ section + section {
     font-size: 0.875rem;
     cursor: pointer;
 }
+/* NOVA Bank - Transaction Filter Buttons */
+.transaction-filters button {
+    min-height: 40px;
+    padding: 9px 16px;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.transaction-filters button:hover:not(:disabled) {
+    background: #1d4ed8;
+}

@@ -3706,3 +3706,17 @@ section + section {
     max-width: 100%;
     box-sizing: border-box;
 }
+/* NOVA Bank - Mobile Transaction Filters */
+@media (max-width: 600px) {
+    .transaction-filters {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .transaction-filters input,
+    .transaction-filters select {
+        width: 100%;
+        min-width: 0;
+    }
+}

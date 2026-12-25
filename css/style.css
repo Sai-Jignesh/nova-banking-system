@@ -3631,3 +3631,14 @@ section + section {
     line-height: 1.5;
     font-variant-numeric: tabular-nums;
 }
+/* NOVA Bank - Transaction List Mobile Spacing */
+@media (max-width: 600px) {
+    .transaction-list {
+        font-size: 0.85rem;
+    }
+
+    .transaction-list .transaction-row {
+        padding: 14px 10px;
+        gap: 10px;
+    }
+}

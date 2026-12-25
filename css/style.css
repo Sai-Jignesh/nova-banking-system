@@ -3853,3 +3853,15 @@ section + section {
         min-height: 44px;
     }
 }
+/* NOVA Bank - Filter Panel Accessibility */
+.transaction-filters:focus-within {
+    border-color: #93c5fd;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .transaction-filters,
+    .transaction-filters * {
+        transition: none;
+    }
+}

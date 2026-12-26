@@ -4006,3 +4006,13 @@ section + section {
         box-sizing: border-box;
     }
 }
+/* NOVA Bank - Keyboard Accessibility */
+:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+}
+
+button:focus-visible,
+a:focus-visible {
+    border-radius: 4px;
+}

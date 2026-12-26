@@ -4059,3 +4059,12 @@ tbody tr {
         transition: none;
     }
 }
+/* NOVA Bank - Table Cell Alignment */
+tbody td {
+    vertical-align: middle;
+    line-height: 1.5;
+}
+
+tbody td:last-child {
+    white-space: nowrap;
+}

@@ -4079,3 +4079,15 @@ tbody td:last-child {
         padding: 10px 12px;
     }
 }
+/* NOVA Bank - Mobile Table Scrolling */
+@media (max-width: 600px) {
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table-container table {
+        min-width: 600px;
+    }
+}

@@ -3981,3 +3981,12 @@ section + section {
         transition: none;
     }
 }
+/* NOVA Bank - Transaction Filter Spacing */
+.transaction-filters {
+    gap: 16px;
+}
+
+.transaction-filters input,
+.transaction-filters select {
+    min-width: 0;
+}

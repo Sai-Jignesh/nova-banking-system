@@ -3916,3 +3916,9 @@ section + section {
         font-size: 16px;
     }
 }
+/* NOVA Bank - Filter Panel Border Styling */
+.transaction-filters {
+    border-color: #dbe3ee;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}

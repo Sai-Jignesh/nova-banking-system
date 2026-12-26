@@ -3969,3 +3969,15 @@ section + section {
     outline: none;
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
+/* NOVA Bank - Filter Input Transitions */
+.transaction-filters input,
+.transaction-filters select {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .transaction-filters input,
+    .transaction-filters select {
+        transition: none;
+    }
+}

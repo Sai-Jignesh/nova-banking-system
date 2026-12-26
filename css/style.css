@@ -4100,3 +4100,18 @@ tbody:empty::after {
     text-align: center;
     font-size: 14px;
 }
+/* NOVA Bank - Table Column Consistency */
+table {
+    table-layout: auto;
+}
+
+th,
+td {
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+    table {
+        table-layout: auto;
+    }
+}

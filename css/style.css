@@ -3922,3 +3922,15 @@ section + section {
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
 }
+/* NOVA Bank - Filter Panel Responsive Behavior */
+@media (min-width: 601px) {
+    .transaction-filters {
+        flex-direction: row;
+        align-items: flex-end;
+    }
+
+    .transaction-filters input,
+    .transaction-filters select {
+        flex: 1 1 160px;
+    }
+}

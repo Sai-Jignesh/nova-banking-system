@@ -3934,3 +3934,20 @@ section + section {
         flex: 1 1 160px;
     }
 }
+/* NOVA Bank - Filter Panel Hover Feedback */
+.transaction-filters {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (hover: hover) {
+    .transaction-filters:hover {
+        border-color: #cbd5e1;
+        box-shadow: 0 4px 10px rgba(15, 23, 42, 0.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .transaction-filters {
+        transition: none;
+    }
+}

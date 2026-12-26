@@ -4091,3 +4091,12 @@ tbody td:last-child {
         min-width: 600px;
     }
 }
+/* NOVA Bank - Table Empty State */
+tbody:empty::after {
+    content: "No records available";
+    display: table-cell;
+    padding: 28px 16px;
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+}

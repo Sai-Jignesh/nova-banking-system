@@ -3951,3 +3951,14 @@ section + section {
         transition: none;
     }
 }
+/* NOVA Bank - Filter Panel Button Alignment */
+.transaction-filters button {
+    align-self: flex-end;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .transaction-filters button {
+        align-self: stretch;
+    }
+}

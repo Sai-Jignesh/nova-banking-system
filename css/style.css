@@ -4068,3 +4068,14 @@ tbody td {
 tbody td:last-child {
     white-space: nowrap;
 }
+/* NOVA Bank - Mobile Table Readability */
+@media (max-width: 600px) {
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 10px 12px;
+    }
+}

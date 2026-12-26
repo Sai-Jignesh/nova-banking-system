@@ -3904,3 +3904,15 @@ section + section {
 .transaction-filters label {
     margin-right: 6px;
 }
+/* NOVA Bank - Mobile Filter Panel Readability */
+@media (max-width: 600px) {
+    .transaction-filters label {
+        font-size: 0.82rem;
+        line-height: 1.5;
+    }
+
+    .transaction-filters input,
+    .transaction-filters select {
+        font-size: 16px;
+    }
+}

@@ -3990,3 +3990,19 @@ section + section {
 .transaction-filters select {
     min-width: 0;
 }
+/* NOVA Bank - Responsive Transaction Filters */
+@media (max-width: 600px) {
+    .transaction-filters {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .transaction-filters input,
+    .transaction-filters select,
+    .transaction-filters button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

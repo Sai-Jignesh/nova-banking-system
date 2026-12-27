@@ -4170,3 +4170,10 @@ textarea::placeholder {
     color: #94a3b8;
     opacity: 1;
 }
+/* NOVA Bank - Disabled Button Appearance */
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}

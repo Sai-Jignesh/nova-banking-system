@@ -4186,3 +4186,13 @@ textarea:disabled {
     cursor: not-allowed;
     opacity: 0.8;
 }
+/* NOVA Bank - Form Validation Feedback */
+input:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+    border-color: #dc2626;
+}
+
+input:invalid:focus-visible,
+textarea:invalid:focus-visible {
+    outline-color: #dc2626;
+}

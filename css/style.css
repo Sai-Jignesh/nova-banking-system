@@ -4156,3 +4156,17 @@ a:hover {
         transition: none;
     }
 }
+/* NOVA Bank - Form Field Consistency */
+input,
+select,
+textarea {
+    font: inherit;
+    color: inherit;
+    box-sizing: border-box;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}

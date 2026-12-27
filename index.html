@@ -319,3 +319,56 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+<script>
+(function () {
+    const tableBody = document.querySelector(
+        ".transactions-table tbody"
+    );
+
+    if (!tableBody || !window.NovaTransactions) return;
+
+    const transactions = NovaTransactions.getRecent(5);
+
+    tableBody.innerHTML = "";
+
+    transactions.forEach(transaction => {
+        const row = document.createElement("tr");
+
+        const isIncome = transaction.type === "income";
+        const sign = isIncome ? "+" : "-";
+
+        const cells = [
+            transaction.description,
+            NovaFormatters.formatDate(transaction.date),
+            transaction.category,
+            sign + " " + NovaFormatters.formatCurrency(
+                transaction.amount
+            ),
+            transaction.status
+        ];
+
+        cells.forEach((value, index) => {
+            const cell = document.createElement("td");
+
+            if (index === 3) {
+                cell.className = isIncome
+                    ? "income-amount"
+                    : "expense-amount";
+            }
+
+            if (index === 4) {
+                const status = document.createElement("span");
+                status.className = "status-success";
+                status.textContent = value;
+                cell.appendChild(status);
+            } else {
+                cell.textContent = value;
+            }
+
+            row.appendChild(cell);
+        });
+
+        tableBody.appendChild(row);
+    });
+})();
+</script>

@@ -1,5 +1,5 @@
 
-/* NOVA Bank - Sample Account Data */
+/* NOVA Bank - Account Management */
 
 const NovaAccounts = {
     records: [
@@ -40,13 +40,19 @@ const NovaAccounts = {
     },
 
     getAccountById(id) {
-        return this.records.find(account => account.id === id) || null;
+        return this.records.find(
+            account => account.id === id
+        ) || null;
     },
 
     getActiveAccounts() {
         return this.records.filter(
             account => account.status === "Active"
         );
+    },
+
+    getAccountCount() {
+        return this.records.length;
     }
 };
 

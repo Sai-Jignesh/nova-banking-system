@@ -274,3 +274,48 @@
 <script src="js/analytics.js"></script>
 <script src="js/clipboard.js"></script>
 <script src="js/greeting.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Get NOVA Bank application data
+    const totalBalance = NovaAccounts.getTotalBalance();
+    const summary = NovaAnalytics.getSummary();
+
+    // Format currency
+    const formatMoney = (amount) => {
+        return NovaFormatters.formatCurrency(amount);
+    };
+
+    // Update total account balance
+    document.querySelector(".balance-card h2").textContent =
+        formatMoney(totalBalance);
+
+    // Update income
+    const overviewCards = document.querySelectorAll(
+        ".overview-grid .overview-card h3"
+    );
+
+    if (overviewCards.length >= 3) {
+        overviewCards[0].textContent =
+            formatMoney(summary.totalIncome);
+
+        overviewCards[1].textContent =
+            formatMoney(summary.totalExpenses);
+
+        overviewCards[2].textContent =
+            formatMoney(summary.netSavings);
+    }
+
+    // Update welcome greeting
+    const welcomeHeading = document.querySelector(
+        ".welcome-section h1"
+    );
+
+    if (welcomeHeading) {
+        welcomeHeading.textContent =
+            NovaGreetings.getGreeting("Jignesh");
+    }
+
+});
+</script>

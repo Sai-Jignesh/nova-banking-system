@@ -4115,3 +4115,16 @@ td {
         table-layout: auto;
     }
 }
+/* NOVA Bank - Table Visual Consistency */
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead th:first-child {
+    border-top-left-radius: 10px;
+}
+
+thead th:last-child {
+    border-top-right-radius: 10px;
+}

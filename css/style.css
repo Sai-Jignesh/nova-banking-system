@@ -4229,3 +4229,16 @@ form label {
         max-width: 100%;
     }
 }
+/* NOVA Bank - Form Section Separation */
+form fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+    min-width: 0;
+}
+
+form legend {
+    padding: 0 8px;
+    color: #475569;
+    font-weight: 600;
+}

@@ -4204,3 +4204,13 @@ textarea:invalid:focus-visible {
         border-color: #94a3b8;
     }
 }
+/* NOVA Bank - Form Field Spacing */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form label {
+    margin-bottom: 4px;
+}

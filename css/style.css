@@ -4214,3 +4214,18 @@ form {
 form label {
     margin-bottom: 4px;
 }
+/* NOVA Bank - Responsive Form Layout */
+@media (max-width: 600px) {
+    form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    form input,
+    form select,
+    form textarea,
+    form button {
+        width: 100%;
+        max-width: 100%;
+    }
+}

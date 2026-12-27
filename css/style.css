@@ -4196,3 +4196,11 @@ input:invalid:focus-visible,
 textarea:invalid:focus-visible {
     outline-color: #dc2626;
 }
+/* NOVA Bank - Form Field Hover Feedback */
+@media (hover: hover) {
+    input:not(:disabled):hover,
+    select:not(:disabled):hover,
+    textarea:not(:disabled):hover {
+        border-color: #94a3b8;
+    }
+}

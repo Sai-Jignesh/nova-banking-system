@@ -4285,3 +4285,7 @@ form legend {
 .dashboard-panel:hover {
     transform: translateY(-2px);
 }
+/* NOVA Bank - Panel Border Color */
+.dashboard-panel {
+    border-color: #dbe3ed;
+}

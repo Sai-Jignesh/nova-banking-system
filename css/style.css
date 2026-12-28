@@ -4269,3 +4269,7 @@ form legend {
 .dashboard-panel {
     border-radius: 14px;
 }
+/* NOVA Bank - Dashboard Panel Shadow */
+.dashboard-panel {
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}

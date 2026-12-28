@@ -4242,3 +4242,8 @@ form legend {
     color: #475569;
     font-weight: 600;
 }
+/* NOVA Bank - Smooth Card Transitions */
+.dashboard-panel,
+.overview-card {
+    transition: box-shadow 0.2s ease;
+}

@@ -4247,3 +4247,7 @@ form legend {
 .overview-card {
     transition: box-shadow 0.2s ease;
 }
+/* NOVA Bank - Dashboard Card Hover */
+.overview-card:hover {
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.08);
+}

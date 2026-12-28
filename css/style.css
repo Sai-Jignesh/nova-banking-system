@@ -4265,3 +4265,7 @@ form legend {
     padding: 22px;
     box-sizing: border-box;
 }
+/* NOVA Bank - Dashboard Panel Corners */
+.dashboard-panel {
+    border-radius: 14px;
+}

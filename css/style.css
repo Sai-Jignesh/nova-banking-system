@@ -4277,3 +4277,11 @@ form legend {
 .dashboard-panel h2 {
     color: #1e293b;
 }
+/* NOVA Bank - Panel Hover Transition */
+.dashboard-panel {
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.dashboard-panel:hover {
+    transform: translateY(-2px);
+}

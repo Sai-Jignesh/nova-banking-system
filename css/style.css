@@ -4331,3 +4331,11 @@ form legend {
 .account-item + .account-item {
     border-top: 1px solid #f1f5f9;
 }
+/* NOVA Bank - Account Card Hover */
+.account-item {
+    transition: background-color 0.2s ease;
+}
+
+.account-item:hover {
+    background-color: #f8fafc;
+}

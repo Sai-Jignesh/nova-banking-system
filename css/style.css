@@ -4309,3 +4309,9 @@ form legend {
     font-size: 12px;
     letter-spacing: 0.04em;
 }
+/* NOVA Bank - Account Balance Emphasis */
+.account-item strong {
+    color: #0f172a;
+    font-weight: 700;
+    white-space: nowrap;
+}

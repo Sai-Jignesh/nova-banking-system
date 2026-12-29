@@ -4327,3 +4327,7 @@ form legend {
     width: 22px;
     height: 22px;
 }
+/* NOVA Bank - Account Card Separator */
+.account-item + .account-item {
+    border-top: 1px solid #f1f5f9;
+}

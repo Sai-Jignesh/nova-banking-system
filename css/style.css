@@ -4298,3 +4298,8 @@ form legend {
     gap: 14px;
     padding: 14px 0;
 }
+/* NOVA Bank - Account Name Typography */
+.account-details h3 {
+    font-size: 15px;
+    font-weight: 600;
+}

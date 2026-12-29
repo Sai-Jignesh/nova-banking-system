@@ -4293,3 +4293,8 @@ form legend {
 .dashboard-panel:hover {
     border-color: #94a3b8;
 }
+/* NOVA Bank - Account Card Spacing */
+.account-item {
+    gap: 14px;
+    padding: 14px 0;
+}

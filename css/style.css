@@ -4315,3 +4315,10 @@ form legend {
     font-weight: 700;
     white-space: nowrap;
 }
+/* NOVA Bank - Account Icon Alignment */
+.account-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}

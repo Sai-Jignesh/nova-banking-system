@@ -4322,3 +4322,8 @@ form legend {
     justify-content: center;
     flex-shrink: 0;
 }
+/* NOVA Bank - Account Icon Size */
+.account-icon svg {
+    width: 22px;
+    height: 22px;
+}

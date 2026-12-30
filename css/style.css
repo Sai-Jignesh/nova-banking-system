@@ -4359,3 +4359,8 @@ form legend {
 .sidebar-nav .nav-link {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
+/* NOVA Bank - Dashboard Heading Weight */
+.welcome-section h1 {
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}

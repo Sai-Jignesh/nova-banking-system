@@ -4364,3 +4364,8 @@ form legend {
     font-weight: 700;
     letter-spacing: -0.03em;
 }
+/* NOVA Bank - Dashboard Subtitle */
+.welcome-section p {
+    color: #64748b;
+    line-height: 1.6;
+}

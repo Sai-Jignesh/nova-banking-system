@@ -4391,3 +4391,8 @@ form legend {
     font-variant-numeric: tabular-nums;
     letter-spacing: -0.02em;
 }
+/* NOVA Bank - Transaction Table Typography */
+tbody td {
+    font-size: 13px;
+    line-height: 1.5;
+}

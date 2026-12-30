@@ -4339,3 +4339,9 @@ form legend {
 .account-item:hover {
     background-color: #f8fafc;
 }
+/* NOVA Bank - Sidebar Link Spacing */
+.sidebar-nav .nav-link {
+    gap: 12px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}

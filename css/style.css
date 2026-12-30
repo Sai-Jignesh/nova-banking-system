@@ -4369,3 +4369,9 @@ form legend {
     color: #64748b;
     line-height: 1.6;
 }
+/* NOVA Bank - Overview Card Alignment */
+.overview-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

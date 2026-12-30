@@ -4381,3 +4381,8 @@ form legend {
     font-weight: 700;
     font-variant-numeric: tabular-nums;
 }
+/* NOVA Bank - Account Icon Background */
+.account-icon {
+    border-radius: 12px;
+    background-color: #eff6ff;
+}

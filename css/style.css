@@ -4355,3 +4355,7 @@ form legend {
     font-weight: 600;
     background-color: #eff6ff;
 }
+/* NOVA Bank - Sidebar Hover Transition */
+.sidebar-nav .nav-link {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}

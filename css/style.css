@@ -4375,3 +4375,9 @@ form legend {
     flex-direction: column;
     justify-content: space-between;
 }
+/* NOVA Bank - Overview Value Emphasis */
+.overview-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}

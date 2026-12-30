@@ -4396,3 +4396,7 @@ tbody td {
     font-size: 13px;
     line-height: 1.5;
 }
+/* NOVA Bank - Page Background Refinement */
+body {
+    background-color: #f8fafc;
+}

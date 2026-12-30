@@ -4350,3 +4350,8 @@ form legend {
     width: 19px;
     height: 19px;
 }
+/* NOVA Bank - Sidebar Active State */
+.sidebar-nav .nav-link.active {
+    font-weight: 600;
+    background-color: #eff6ff;
+}

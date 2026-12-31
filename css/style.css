@@ -4430,3 +4430,7 @@ tbody td {
 .overview-card {
     border: 1px solid #e2e8f0;
 }
+/* NOVA Bank - Overview Card Corners */
+.overview-card {
+    border-radius: 14px;
+}

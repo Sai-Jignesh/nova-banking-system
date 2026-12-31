@@ -4421,3 +4421,8 @@ thead th {
     padding-top: 14px;
     padding-bottom: 14px;
 }
+/* NOVA Bank - Transaction Row Spacing */
+tbody td {
+    padding-top: 14px;
+    padding-bottom: 14px;
+}

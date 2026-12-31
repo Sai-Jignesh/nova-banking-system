@@ -4408,3 +4408,7 @@ body {
 .sidebar-nav .nav-link {
     font-weight: 500;
 }
+/* NOVA Bank - Account Card Background */
+.account-item {
+    background-color: #ffffff;
+}

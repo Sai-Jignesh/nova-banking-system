@@ -4404,3 +4404,7 @@ body {
 .sidebar-nav .nav-link svg {
     margin-right: 4px;
 }
+/* NOVA Bank - Sidebar Text Weight */
+.sidebar-nav .nav-link {
+    font-weight: 500;
+}

@@ -4426,3 +4426,7 @@ tbody td {
     padding-top: 14px;
     padding-bottom: 14px;
 }
+/* NOVA Bank - Overview Card Border */
+.overview-card {
+    border: 1px solid #e2e8f0;
+}

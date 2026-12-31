@@ -4400,3 +4400,7 @@ tbody td {
 body {
     background-color: #f8fafc;
 }
+/* NOVA Bank - Sidebar Icon Spacing */
+.sidebar-nav .nav-link svg {
+    margin-right: 4px;
+}

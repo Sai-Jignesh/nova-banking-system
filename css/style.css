@@ -4412,3 +4412,7 @@ body {
 .account-item {
     background-color: #ffffff;
 }
+/* NOVA Bank - Account Card Corners */
+.account-item {
+    border-radius: 10px;
+}
